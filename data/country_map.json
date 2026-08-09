@@ -1,0 +1,122 @@
+{
+ "US": {
+  "name_zh": "美国",
+  "name_en": "United States",
+  "code": "US"
+ },
+ "DE": {
+  "name_zh": "德国",
+  "name_en": "Germany",
+  "code": "DE"
+ },
+ "GB": {
+  "name_zh": "英国",
+  "name_en": "United Kingdom",
+  "code": "GB"
+ },
+ "FR": {
+  "name_zh": "法国",
+  "name_en": "France",
+  "code": "FR"
+ },
+ "NL": {
+  "name_zh": "荷兰",
+  "name_en": "Netherlands",
+  "code": "NL"
+ },
+ "IE": {
+  "name_zh": "爱尔兰",
+  "name_en": "Ireland",
+  "code": "IE"
+ },
+ "SE": {
+  "name_zh": "瑞典",
+  "name_en": "Sweden",
+  "code": "SE"
+ },
+ "FI": {
+  "name_zh": "芬兰",
+  "name_en": "Finland",
+  "code": "FI"
+ },
+ "CH": {
+  "name_zh": "瑞士",
+  "name_en": "Switzerland",
+  "code": "CH"
+ },
+ "IT": {
+  "name_zh": "意大利",
+  "name_en": "Italy",
+  "code": "IT"
+ },
+ "ES": {
+  "name_zh": "西班牙",
+  "name_en": "Spain",
+  "code": "ES"
+ },
+ "RU": {
+  "name_zh": "俄罗斯",
+  "name_en": "Russia",
+  "code": "RU"
+ },
+ "PL": {
+  "name_zh": "波兰",
+  "name_en": "Poland",
+  "code": "PL"
+ },
+ "AT": {
+  "name_zh": "奥地利",
+  "name_en": "Austria",
+  "code": "AT"
+ },
+ "IN": {
+  "name_zh": "印度",
+  "name_en": "India",
+  "code": "IN"
+ },
+ "AU": {
+  "name_zh": "澳大利亚",
+  "name_en": "Australia",
+  "code": "AU"
+ },
+ "CA": {
+  "name_zh": "加拿大",
+  "name_en": "Canada",
+  "code": "CA"
+ },
+ "JP": {
+  "name_zh": "日本",
+  "name_en": "Japan",
+  "code": "JP"
+ },
+ "KR": {
+  "name_zh": "韩国",
+  "name_en": "Korea",
+  "code": "KR"
+ },
+ "SG": {
+  "name_zh": "新加坡",
+  "name_en": "Singapore",
+  "code": "SG"
+ },
+ "ID": {
+  "name_zh": "印度尼西亚",
+  "name_en": "Indonesia",
+  "code": "ID"
+ },
+ "MY": {
+  "name_zh": "马来西亚",
+  "name_en": "Malaysia",
+  "code": "MY"
+ },
+ "TH": {
+  "name_zh": "泰国",
+  "name_en": "Thailand",
+  "code": "TH"
+ },
+ "CN": {
+  "name_zh": "中国",
+  "name_en": "China",
+  "code": "CN"
+ }
+}

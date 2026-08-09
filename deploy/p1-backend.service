@@ -1,0 +1,30 @@
+# FastAPI 后端 systemd 服务
+# 部署：sudo cp deploy/p1-backend.service /etc/systemd/system/
+#       sudo systemctl daemon-reload && sudo systemctl enable --now p1-backend
+
+[Unit]
+Description=P1 Global Data Center Backend (FastAPI)
+After=network.target
+
+[Service]
+Type=simple
+User=p1
+Group=p1
+WorkingDirectory=/opt/p1/code/backend
+Environment="P1_DB_PATH=/opt/p1/data/db.sqlite3"
+Environment="PATH=/opt/p1/code/backend/.venv/bin:/usr/bin"
+ExecStart=/opt/p1/code/backend/.venv/bin/uvicorn app.main:app \
+    --host 127.0.0.1 --port 8000 --workers 2 --no-access-log
+Restart=always
+RestartSec=5
+StandardOutput=append:/var/log/p1/backend.log
+StandardError=append:/var/log/p1/backend.err.log
+
+# 安全加固
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/opt/p1/data /var/log/p1
+
+[Install]
+WantedBy=multi-user.target

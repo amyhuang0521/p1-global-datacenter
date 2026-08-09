@@ -1,0 +1,26 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# ===== Node / 前端 =====
+node_modules/
+dist/
+.vite/
+
+# ===== 数据库（可重新生成）=====
+data/db.sqlite3
+
+# ===== 日志 =====
+*.log
+/var/log/
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+.vscode/
+.idea/

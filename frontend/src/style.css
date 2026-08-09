@@ -1,0 +1,10 @@
+/* 全局基础样式：深空背景 */
+html, body, #app {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: #05070f;
+  overflow: hidden;
+}
+* { box-sizing: border-box; }

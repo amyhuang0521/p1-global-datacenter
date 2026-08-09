@@ -1,0 +1,3861 @@
+[
+ {
+  "name": "AWS 美国东部（弗吉尼亚北部）区域园区",
+  "country": "美国",
+  "country_code": "US",
+  "city": "弗吉尼亚州阿什本",
+  "lon": -77.49,
+  "lat": 39.04,
+  "year": 2006,
+  "operator": "AWS/亚马逊",
+  "operator_type": "互联网云厂商",
+  "scale": "全球规模最大的云区域之一，6个可用区，容量估算达吉瓦级",
+  "features": [
+   "全球最大云区域",
+   "可用区密集",
+   "AI算力"
+  ],
+  "source": "infrastructure.aws；aws.amazon.com区域列表"
+ },
+ {
+  "name": "AWS 弗吉尼亚北部（斯特灵）园区",
+  "country": "美国",
+  "country_code": "US",
+  "city": "弗吉尼亚州斯特灵",
+  "lon": -77.43,
+  "lat": 39.01,
+  "year": null,
+  "operator": "AWS/亚马逊",
+  "operator_type": "互联网云厂商",
+  "scale": "us-east-1 可用区承载园区之一（规模待核实）",
+  "features": [
+   "可用区承载园区",
+   "年份待核实"
+  ],
+  "source": "Baxtel/DatacenterMap；年份待核实"
+ },
+ {
+  "name": "AWS 美国东部（俄亥俄）区域园区",
+  "country": "美国",
+  "country_code": "US",
+  "city": "俄亥俄州哥伦布（纽奥巴尼）",
+  "lon": -82.81,
+  "lat": 40.08,
+  "year": 2016,
+  "operator": "AWS/亚马逊",
+  "operator_type": "互联网云厂商",
+  "scale": "3个可用区，规模待核实",
+  "features": [
+   "2016年10月启用",
+   "AI算力"
+  ],
+  "source": "infrastructure.aws；AWS 2016年10月发布 us-east-2 官方新闻稿"
+ },
+ {
+  "name": "AWS 美国西部（俄勒冈）区域园区",
+  "country": "美国",
+  "country_code": "US",
+  "city": "俄勒冈州博德曼",
+  "lon": -119.7,
+  "lat": 45.84,
+  "year": 2011,
+  "operator": "AWS/亚马逊",
+  "operator_type": "互联网云厂商",
+  "scale": "4个可用区，大型区域园区",
+  "features": [
+   "绿色水电",
+   "2011年启用"
+  ],
+  "source": "infrastructure.aws；AWS 2010年11月宣布、2011年启用新闻稿"
+ },
+ {
+  "name": "AWS 美国西部（北加州）区域园区",
+  "country": "美国",
+  "country_code": "US",
+  "city": "加利福尼亚州圣何塞",
+  "lon": -121.89,
+  "lat": 37.34,
+  "year": 2007,
+  "operator": "AWS/亚马逊",
+  "operator_type": "互联网云厂商",
+  "scale": "3个可用区，规模待核实",
+  "features": [
+   "早期区域",
+   "2007年启用"
+  ],
+  "source": "infrastructure.aws；维基百科 AWS 区域列表"
+ },
+ {
+  "name": "微软昆西数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "华盛顿州昆西",
+  "lon": -119.85,
+  "lat": 47.23,
+  "year": 2007,
+  "operator": "Microsoft/微软",
+  "operator_type": "互联网云厂商",
+  "scale": "270英亩园区，服务 Azure West US 区域",
+  "features": [
+   "绿色能源",
+   "水电",
+   "自研芯片部署"
+  ],
+  "source": "epa.gov水复用案例；local.microsoft.com"
+ },
+ {
+  "name": "微软圣安东尼奥数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "德克萨斯州圣安东尼奥",
+  "lon": -98.49,
+  "lat": 29.42,
+  "year": 2008,
+  "operator": "Microsoft/微软",
+  "operator_type": "互联网云厂商",
+  "scale": "服务 Azure South Central US 区域，规模待核实",
+  "features": [
+   "早期自建数据中心"
+  ],
+  "source": "InformationWeek 2008年报道；local.microsoft.com"
+ },
+ {
+  "name": "微软博伊顿数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "弗吉尼亚州博伊顿",
+  "lon": -78.39,
+  "lat": 36.66,
+  "year": 2015,
+  "operator": "Microsoft/微软",
+  "operator_type": "互联网云厂商",
+  "scale": "约50万平方英尺级园区，服务 Azure East US 区域",
+  "features": [
+   "核电采购(Constellation 24/7)",
+   "大规模园区"
+  ],
+  "source": "world-nuclear-news.org；local.microsoft.com"
+ },
+ {
+  "name": "微软西得梅因数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "爱荷华州西得梅因",
+  "lon": -93.71,
+  "lat": 41.58,
+  "year": 2012,
+  "operator": "Microsoft/微软",
+  "operator_type": "互联网云厂商",
+  "scale": "Project Alluvion 约200MW，服务 Azure Central US 区域",
+  "features": [
+   "AI超级计算机",
+   "绿色能源",
+   "大规模园区"
+  ],
+  "source": "news.microsoft.com；baxtel.com"
+ },
+ {
+  "name": "微软芝加哥数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "伊利诺伊州芝加哥",
+  "lon": -87.63,
+  "lat": 41.88,
+  "year": 2008,
+  "operator": "Microsoft/微软",
+  "operator_type": "互联网云厂商",
+  "scale": "服务 Azure North Central US 区域（规模待核实）",
+  "features": [
+   "早期自建数据中心"
+  ],
+  "source": "InformationWeek 2008年报道"
+ },
+ {
+  "name": "微软芒特普莱森特（Fairwater）AI园区",
+  "country": "美国",
+  "country_code": "US",
+  "city": "威斯康星州芒特普莱森特",
+  "lon": -87.88,
+  "lat": 42.73,
+  "year": 2026,
+  "operator": "Microsoft/微软（为OpenAI建设）",
+  "operator_type": "互联网云厂商",
+  "scale": "首期33亿美元AI园区（首栋预计2026年上线），后续获批再建15栋",
+  "features": [
+   "AI智算",
+   "在建",
+   "为OpenAI提供算力"
+  ],
+  "source": "cnbc.com 2026-01-26；rcedc.org"
+ },
+ {
+  "name": "谷歌达尔斯数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "俄勒冈州达尔斯",
+  "lon": -121.18,
+  "lat": 45.6,
+  "year": 2006,
+  "operator": "Google/谷歌",
+  "operator_type": "互联网云厂商",
+  "scale": "约30英亩，Google首个全球数据中心，GCP us-west1 区域",
+  "features": [
+   "首个Google数据中心",
+   "水电",
+   "绿色能源"
+  ],
+  "source": "xinhuanet.com；datacenters.google"
+ },
+ {
+  "name": "谷歌康瑟尔布拉夫斯数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "爱荷华州康瑟尔布拉夫斯",
+  "lon": -95.86,
+  "lat": 41.26,
+  "year": 2009,
+  "operator": "Google/谷歌",
+  "operator_type": "互联网云厂商",
+  "scale": "55英亩园区，多次扩建，GCP us-central1 区域",
+  "features": [
+   "GCP核心区域",
+   "2009年启用(待核实)"
+  ],
+  "source": "datacenters.google；InformationWeek 2007年报道"
+ },
+ {
+  "name": "谷歌伯克利县（芒特霍利）数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "南卡罗来纳州蒙克斯科纳",
+  "lon": -80.01,
+  "lat": 33.2,
+  "year": 2008,
+  "operator": "Google/谷歌",
+  "operator_type": "互联网云厂商",
+  "scale": "大型园区，累计投资超数十亿美元，GCP us-east1 区域",
+  "features": [
+   "GCP us-east1(2015年上线)",
+   "2025年再投90亿美元扩建"
+  ],
+  "source": "charlestondigitalcorridor.com；datacenters.google"
+ },
+ {
+  "name": "谷歌亨德森数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "内华达州亨德森",
+  "lon": -114.98,
+  "lat": 36.04,
+  "year": 2021,
+  "operator": "Google/谷歌",
+  "operator_type": "互联网云厂商",
+  "scale": "首期投资6亿美元，2020年再投6亿美元扩建",
+  "features": [
+   "太阳能",
+   "绿色能源"
+  ],
+  "source": "unr.edu；datacenters.google"
+ },
+ {
+  "name": "谷歌斯托里县数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "内华达州斯托里县",
+  "lon": -119.53,
+  "lat": 39.44,
+  "year": null,
+  "operator": "Google/谷歌",
+  "operator_type": "互联网云厂商",
+  "scale": "投资6亿美元（2020年9月宣布）",
+  "features": [
+   "2020年宣布",
+   "启用年份待核实"
+  ],
+  "source": "areadevelopment.com；datacenters.google"
+ },
+ {
+  "name": "谷歌兰卡斯特数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "俄亥俄州兰卡斯特",
+  "lon": -82.6,
+  "lat": 39.71,
+  "year": null,
+  "operator": "Google/谷歌",
+  "operator_type": "互联网云厂商",
+  "scale": "GCP us-east5（哥伦布）区域基础设施，2023年宣布两座新数据中心",
+  "features": [
+   "AI智算",
+   "年份待核实"
+  ],
+  "source": "datacenterdynamics.com；everything.explained.today"
+ },
+ {
+  "name": "谷歌普赖尔（梅斯县）数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "俄克拉荷马州普赖尔",
+  "lon": -95.32,
+  "lat": 36.31,
+  "year": 2011,
+  "operator": "Google/谷歌",
+  "operator_type": "互联网云厂商",
+  "scale": "曾被列为世界最大数据中心之一，多次扩建",
+  "features": [
+   "绿色能源",
+   "大型园区"
+  ],
+  "source": "okcommerce.gov；wikimili.com"
+ },
+ {
+  "name": "谷歌道格拉斯县数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "佐治亚州利西亚斯普林斯",
+  "lon": -84.66,
+  "lat": 33.79,
+  "year": 2007,
+  "operator": "Google/谷歌",
+  "operator_type": "互联网云厂商",
+  "scale": "累计投资超12亿美元，多栋建筑，GCP us-southeast1 区域",
+  "features": [
+   "2007年首个设施",
+   "AI算力"
+  ],
+  "source": "servercountry.org；statesboroherald.com"
+ },
+ {
+  "name": "Meta 普赖恩维尔数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "俄勒冈州普赖恩维尔",
+  "lon": -120.83,
+  "lat": 44.3,
+  "year": 2010,
+  "operator": "Meta/Facebook",
+  "operator_type": "互联网云厂商",
+  "scale": "首期约1.4万㎡，后倍增至约3万㎡",
+  "features": [
+   "Meta首个自建数据中心",
+   "自然风冷",
+   "PUE低至1.073"
+  ],
+  "source": "solution.zhiding.cn（OCP，2010年12月完工）"
+ },
+ {
+  "name": "Meta 福里斯特城数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "北卡罗来纳州福里斯特城",
+  "lon": -81.87,
+  "lat": 35.33,
+  "year": 2012,
+  "operator": "Meta/Facebook",
+  "operator_type": "互联网云厂商",
+  "scale": "约160MW IT负载，Meta第二大园区",
+  "features": [
+   "绿色能源",
+   "大规模园区"
+  ],
+  "source": "aitcommunity.org；usdatamap.com"
+ },
+ {
+  "name": "Meta 鹰山数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "犹他州鹰山",
+  "lon": -112.01,
+  "lat": 40.31,
+  "year": 2024,
+  "operator": "Meta/Facebook",
+  "operator_type": "互联网云厂商",
+  "scale": "约97万平方英尺建筑，后续扩建中",
+  "features": [
+   "AI智算",
+   "新建园区"
+  ],
+  "source": "news.cgtn.com（2024年7月建成）"
+ },
+ {
+  "name": "Meta 亨茨维尔数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "阿拉巴马州亨茨维尔",
+  "lon": -86.59,
+  "lat": 34.73,
+  "year": 2021,
+  "operator": "Meta/Facebook",
+  "operator_type": "互联网云厂商",
+  "scale": "从97万平方英尺扩建至近350万平方英尺",
+  "features": [
+   "LEED金级",
+   "大规模扩建"
+  ],
+  "source": "datacenterdynamics.com（2021年9月启用）；datacenters.atmeta.com"
+ },
+ {
+  "name": "Meta 坦普尔数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "德克萨斯州坦普尔",
+  "lon": -97.34,
+  "lat": 31.1,
+  "year": 2024,
+  "operator": "Meta/Facebook",
+  "operator_type": "互联网云厂商",
+  "scale": "投资8亿美元，约90万平方英尺",
+  "features": [
+   "AI智算",
+   "新建园区"
+  ],
+  "source": "cls.cn（2022年宣布，2024年运营）"
+ },
+ {
+  "name": "Oracle 阿什本区域",
+  "country": "美国",
+  "country_code": "US",
+  "city": "弗吉尼亚州阿什本",
+  "lon": -77.49,
+  "lat": 39.04,
+  "year": 2017,
+  "operator": "Oracle/甲骨文",
+  "operator_type": "互联网云厂商",
+  "scale": "OCI 首个商业云区域，多可用区",
+  "features": [
+   "首个OCI区域"
+  ],
+  "source": "oracle.com；docs.oracle.com（OCI 区域列表）"
+ },
+ {
+  "name": "Oracle 凤凰城区域",
+  "country": "美国",
+  "country_code": "US",
+  "city": "亚利桑那州凤凰城",
+  "lon": -112.07,
+  "lat": 33.45,
+  "year": 2018,
+  "operator": "Oracle/甲骨文",
+  "operator_type": "互联网云厂商",
+  "scale": "OCI 3个可用区",
+  "features": [],
+  "source": "oracle.com；docs.oracle.com（OCI 区域列表）"
+ },
+ {
+  "name": "Oracle 盐湖城区域",
+  "country": "美国",
+  "country_code": "US",
+  "city": "犹他州盐湖城",
+  "lon": -111.89,
+  "lat": 40.76,
+  "year": 2020,
+  "operator": "Oracle/甲骨文",
+  "operator_type": "互联网云厂商",
+  "scale": "OCI 3个可用区",
+  "features": [],
+  "source": "oracle.com；docs.oracle.com（OCI 区域列表）"
+ },
+ {
+  "name": "xAI Colossus 孟菲斯超算",
+  "country": "美国",
+  "country_code": "US",
+  "city": "田纳西州孟菲斯",
+  "lon": -90.05,
+  "lat": 35.15,
+  "year": 2024,
+  "operator": "xAI",
+  "operator_type": "AI算力公司",
+  "scale": "首期10万块H100 GPU，2025年中扩至约23万GPU，规划总功率2GW",
+  "features": [
+   "AI智算",
+   "全球最大单体AI训练集群",
+   "燃气发电"
+  ],
+  "source": "nvidianews.nvidia.com；techblog.comsoc.org（2024年9月上线）"
+ },
+ {
+  "name": "特斯拉 Cortex 奥斯汀AI集群",
+  "country": "美国",
+  "country_code": "US",
+  "city": "德克萨斯州奥斯汀",
+  "lon": -97.74,
+  "lat": 30.27,
+  "year": 2024,
+  "operator": "Tesla/特斯拉",
+  "operator_type": "AI算力公司",
+  "scale": "Giga Texas 旁 AI 训练集群，数万块GPU（规模待核实）",
+  "features": [
+   "AI智算",
+   "FSD训练"
+  ],
+  "source": "teslarati.com（Cortex 2024年上线）"
+ },
+ {
+  "name": "CoreWeave 拉斯维加斯（LAS1）数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "内华达州拉斯维加斯",
+  "lon": -115.14,
+  "lat": 36.17,
+  "year": null,
+  "operator": "CoreWeave",
+  "operator_type": "AI算力公司",
+  "scale": "位于 Switch Core Campus（巴杜拉大道5605号），容量待核实",
+  "features": [
+   "GPU云",
+   "AI算力",
+   "年份待核实"
+  ],
+  "source": "ecscoupon.com（CoreWeave数据中心区域与位置）"
+ },
+ {
+  "name": "CoreWeave 普莱诺数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "德克萨斯州普莱诺",
+  "lon": -96.7,
+  "lat": 33.02,
+  "year": 2025,
+  "operator": "CoreWeave",
+  "operator_type": "AI算力公司",
+  "scale": "计划投资16亿美元，2025-2026年分阶段交付",
+  "features": [
+   "AI算力",
+   "在建"
+  ],
+  "source": "baijiahao.baidu.com（2023年7月宣布16亿美元投资）"
+ },
+ {
+  "name": "Crusoe 阿比林（星际之门）AI园区",
+  "country": "美国",
+  "country_code": "US",
+  "city": "德克萨斯州阿比林",
+  "lon": -99.73,
+  "lat": 32.45,
+  "year": 2025,
+  "operator": "Oracle/Crusoe/OpenAI（Stargate合资）",
+  "operator_type": "AI算力公司",
+  "scale": "Lancium Clean Campus 规划约1.8GW（约70万GPU），首期2025年上线",
+  "features": [
+   "AI智算",
+   "星际之门Stargate",
+   "燃气发电"
+  ],
+  "source": "businesstimes.com.sg；36kr.com"
+ },
+ {
+  "name": "Crusoe 沃斯堡数据中心",
+  "country": "美国",
+  "country_code": "US",
+  "city": "德克萨斯州沃斯堡",
+  "lon": -97.33,
+  "lat": 32.76,
+  "year": 2025,
+  "operator": "Crusoe Energy",
+  "operator_type": "AI算力公司",
+  "scale": "200MW（2024年7月宣布，交付待核实）",
+  "features": [
+   "AI智算",
+   "燃气/绿色能源"
+  ],
+  "source": "sohu.com（Lancium与Crusoe 200MW协议）"
+ },
+ {
+  "name": "Equinix NY4",
+  "country": "美国",
+  "country_code": "US",
+  "city": "新泽西州锡考克斯",
+  "lon": -74.07,
+  "lat": 40.78,
+  "year": null,
+  "operator": "Equinix",
+  "operator_type": "第三方IDC",
+  "scale": "约18MW，纽约金融交易互联枢纽",
+  "features": [
+   "金融互联枢纽",
+   "IBX",
+   "年份待核实"
+  ],
+  "source": "equinix.com；dcpulse.com"
+ },
+ {
+  "name": "Equinix SV5（硅谷）",
+  "country": "美国",
+  "country_code": "US",
+  "city": "加利福尼亚州森尼韦尔",
+  "lon": -122.04,
+  "lat": 37.37,
+  "year": null,
+  "operator": "Equinix",
+  "operator_type": "第三方IDC",
+  "scale": "硅谷最大IBX园区之一",
+  "features": [
+   "硅谷互联枢纽",
+   "年份待核实"
+  ],
+  "source": "equinix.com"
+ },
+ {
+  "name": "Equinix DA1（达拉斯）",
+  "country": "美国",
+  "country_code": "US",
+  "city": "德克萨斯州达拉斯",
+  "lon": -96.8,
+  "lat": 32.78,
+  "year": null,
+  "operator": "Equinix",
+  "operator_type": "第三方IDC",
+  "scale": "达拉斯核心互联枢纽",
+  "features": [
+   "互联枢纽",
+   "年份待核实"
+  ],
+  "source": "peeringdb.com；DataCenterJournal"
+ },
+ {
+  "name": "Digital Realty 北弗吉尼亚园区",
+  "country": "美国",
+  "country_code": "US",
+  "city": "弗吉尼亚州阿什本",
+  "lon": -77.49,
+  "lat": 39.04,
+  "year": null,
+  "operator": "Digital Realty",
+  "operator_type": "第三方IDC",
+  "scale": "全球300+数据中心（公司2004年成立），Ashburn为核心园区之一",
+  "features": [
+   "数据中心走廊",
+   "大型园区",
+   "年份待核实"
+  ],
+  "source": "digitalrealty.com；baike.baidu.com"
+ },
+ {
+  "name": "QTS 里士满园区",
+  "country": "美国",
+  "country_code": "US",
+  "city": "弗吉尼亚州里士满（亨里科县）",
+  "lon": -77.44,
+  "lat": 37.54,
+  "year": null,
+  "operator": "QTS",
+  "operator_type": "第三方IDC",
+  "scale": "旗舰超大规模园区，多次扩建（百万平方英尺级）",
+  "features": [
+   "超大规模园区",
+   "年份待核实"
+  ],
+  "source": "q.com；interglobix.com"
+ },
+ {
+  "name": "QTS 亚特兰大园区",
+  "country": "美国",
+  "country_code": "US",
+  "city": "佐治亚州苏万尼",
+  "lon": -84.07,
+  "lat": 34.05,
+  "year": null,
+  "operator": "QTS",
+  "operator_type": "第三方IDC",
+  "scale": "亚特兰大都市区园区，多栋建筑",
+  "features": [
+   "托管园区",
+   "年份待核实"
+  ],
+  "source": "q.com；QTS SEC 10-K"
+ },
+ {
+  "name": "CyrusOne 凤凰城（钱德勒）园区",
+  "country": "美国",
+  "country_code": "US",
+  "city": "亚利桑那州钱德勒",
+  "lon": -111.84,
+  "lat": 33.31,
+  "year": null,
+  "operator": "CyrusOne",
+  "operator_type": "第三方IDC",
+  "scale": "PHX系列多栋超大规模托管设施",
+  "features": [
+   "超大规模托管",
+   "年份待核实"
+  ],
+  "source": "cyrusone.com；he.net 网络地图"
+ },
+ {
+  "name": "CyrusOne 达拉斯/艾伦园区",
+  "country": "美国",
+  "country_code": "US",
+  "city": "德克萨斯州艾伦",
+  "lon": -96.67,
+  "lat": 33.1,
+  "year": null,
+  "operator": "CyrusOne",
+  "operator_type": "第三方IDC",
+  "scale": "DFW区域多栋园区，超大规模托管",
+  "features": [
+   "超大规模托管",
+   "年份待核实"
+  ],
+  "source": "cyrusone.com；baxtel.com"
+ },
+ {
+  "name": "AWS 法兰克福区域（eu-central-1）",
+  "country": "德国",
+  "country_code": "DE",
+  "city": "法兰克福",
+  "lon": 8.6821,
+  "lat": 50.1109,
+  "year": 2014,
+  "operator": "AWS/亚马逊",
+  "operator_type": "互联网云厂商",
+  "scale": "3个可用区组成的云区域，AWS欧洲核心区域之一",
+  "features": [
+   "云计算区域",
+   "3可用区",
+   "高可用架构"
+  ],
+  "source": "aws.amazon.com/about-aws/global-infrastructure/regions_az/"
+ },
+ {
+  "name": "Google 哈瑙数据中心（Hanau）",
+  "country": "德国",
+  "country_code": "DE",
+  "city": "哈瑙",
+  "lon": 8.9286,
+  "lat": 50.1265,
+  "year": 2023,
+  "operator": "Google/谷歌",
+  "operator_type": "互联网云厂商",
+  "scale": "Google在德国首个自有数据中心（2023年10月启用），位于法兰克福大都市区",
+  "features": [
+   "德国首个自有DC",
+   "绿色能源",
+   "靠近DE-CIX"
+  ],
+  "source": "op-online.de；datacenters.google/locations/hanau-germany/"
+ },
+ {
+  "name": "Equinix 法兰克福 FR2（IBX）",
+  "country": "德国",
+  "country_code": "DE",
+  "city": "法兰克福",
+  "lon": 8.6821,
+  "lat": 50.1109,
+  "year": null,
+  "operator": "Equinix",
+  "operator_type": "第三方IDC",
+  "scale": "约316,308平方英尺（约29,400平方米），Kruppstraße 121-127",
+  "features": [
+   "欧洲大陆网络密度最高机房之一",
+   "DE-CIX接入",
+   "金融级互联"
+  ],
+  "source": "equinix.com（建成年份待核实）"
+ },
+ {
+  "name": "Equinix 法兰克福 FR5（IBX）",
+  "country": "德国",
+  "country_code": "DE",
+  "city": "法兰克福",
+  "lon": 8.6821,
+  "lat": 50.1109,
+  "year": null,
+  "operator": "Equinix",
+  "operator_type": "第三方IDC",
+  "scale": "Kleyerstrasse 88-90，中立互联枢纽机房",
+  "features": [
+   "网络互联",
+   "运营商中立"
+  ],
+  "source": "equinix.com（建成年份待核实）"
+ },
+ {
+  "name": "OVHcloud 法兰克福数据中心",
+  "country": "德国",
+  "country_code": "DE",
+  "city": "法兰克福",
+  "lon": 8.6821,
+  "lat": 50.1109,
+  "year": null,
+  "operator": "OVHcloud",
+  "operator_type": "互联网云厂商",
+  "scale": "OVHcloud欧洲云节点之一，提供VPS/裸金属托管",
+  "features": [
+   "欧洲本土云厂商",
+   "低成本规模部署"
+  ],
+  "source": "eco.ovhcloud.com（建成年份待核实）"
+ },
+ {
+  "name": "Azure Germany Central（马格德堡，已退役）",
+  "country": "德国",
+  "country_code": "DE",
+  "city": "马格德堡",
+  "lon": 11.6276,
+  "lat": 52.1205,
+  "year": 2016,
+  "operator": "Microsoft/微软",
+  "operator_type": "互联网云厂商",
+  "scale": "德国特殊数据受托人（data trustee）模式区域，2018年10月退役",
+  "features": [
+   "数据受托人合规模式",
+   "已退役",
+   "数据主权"
+  ],
+  "source": "Microsoft Azure区域历史（2016启用/2018退役）"
+ },
+ {
+  "name": "Interxion（Digital Realty）法兰克福园区",
+  "country": "德国",
+  "country_code": "DE",
+  "city": "法兰克福",
+  "lon": 8.6821,
+  "lat": 50.1109,
+  "year": 2000,
+  "operator": "Digital Realty/Interxion",
+  "operator_type": "第三方IDC",
+  "scale": "法兰克福最大IDC集群之一（园区内30+设施），托管DE-CIX互联网交换中心",
+  "features": [
+   "DE-CIX全球最大IX",
+   "互联云核心",
+   "多设施园区"
+  ],
+  "source": "digitalrealty.com；baxtel.com"
+ },
+ {
+  "name": "AWS 伦敦区域（eu-west-2）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "伦敦",
+  "lon": -0.1278,
+  "lat": 51.5074,
+  "year": 2016,
+  "operator": "AWS/亚马逊",
+  "operator_type": "互联网云厂商",
+  "scale": "3个可用区组成的云区域",
+  "features": [
+   "云计算区域",
+   "3可用区",
+   "数据驻留英国"
+  ],
+  "source": "aws.amazon.com区域列表"
+ },
+ {
+  "name": "Azure UK South（伦敦区域）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "伦敦",
+  "lon": -0.1278,
+  "lat": 51.5074,
+  "year": 2016,
+  "operator": "Microsoft/微软",
+  "operator_type": "互联网云厂商",
+  "scale": "Azure英国主要区域，伦敦/英格兰南部多数据中心",
+  "features": [
+   "数据驻留英国",
+   "ISO27001合规",
+   "多数据中心"
+  ],
+  "source": "azure.microsoft.com；local.microsoft.com"
+ },
+ {
+  "name": "Google 沃尔瑟姆克罗斯数据中心（Waltham Cross）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "沃尔瑟姆克罗斯",
+  "lon": -0.0327,
+  "lat": 51.685,
+  "year": 2025,
+  "operator": "Google/谷歌",
+  "operator_type": "互联网云厂商",
+  "scale": "约33英亩园区，10亿美元投资，服务AI与云业务",
+  "features": [
+   "AI算力",
+   "24/7无碳能源",
+   "伦敦大都市区"
+  ],
+  "source": "googlecloudpresscorner.com（2025-09-16启用）；blog.google"
+ },
+ {
+  "name": "Equinix 伦敦 LD4（Slough）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "斯劳（Slough）",
+  "lon": -0.595,
+  "lat": 51.5105,
+  "year": null,
+  "operator": "Equinix",
+  "operator_type": "第三方IDC",
+  "scale": "Buckingham Avenue 2，伦敦西郊枢纽机房",
+  "features": [
+   "伦敦西区枢纽",
+   "金融低延迟",
+   "运营商中立"
+  ],
+  "source": "equinix.com（建成年份待核实）"
+ },
+ {
+  "name": "Digital Realty 伦敦园区（LHR，Slough）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "斯劳（Slough）",
+  "lon": -0.595,
+  "lat": 51.5105,
+  "year": null,
+  "operator": "Digital Realty",
+  "operator_type": "第三方IDC",
+  "scale": "Digital Realty英国最大园区之一，多栋建筑（LHR系列）",
+  "features": [
+   "多设施园区",
+   "云互联",
+   "伦敦西郊"
+  ],
+  "source": "digitalrealty.com（建成年份待核实）"
+ },
+ {
+  "name": "AWS 巴黎区域（eu-west-3）",
+  "country": "法国",
+  "country_code": "FR",
+  "city": "巴黎",
+  "lon": 2.3522,
+  "lat": 48.8566,
+  "year": 2017,
+  "operator": "AWS/亚马逊",
+  "operator_type": "互联网云厂商",
+  "scale": "3个可用区组成的云区域",
+  "features": [
+   "云计算区域",
+   "3可用区",
+   "法国数据驻留"
+  ],
+  "source": "aws.amazon.com区域列表"
+ },
+ {
+  "name": "OVHcloud 格拉沃利讷园区（GRA）",
+  "country": "法国",
+  "country_code": "FR",
+  "city": "格拉沃利讷（Gravelines）",
+  "lon": 2.1277,
+  "lat": 50.987,
+  "year": 2012,
+  "operator": "OVHcloud",
+  "operator_type": "互联网云厂商",
+  "scale": "欧洲最大数据中心园区之一，多栋楼宇（GRA1-4），数十万台服务器",
+  "features": [
+   "欧洲本土云",
+   "大规模低成本",
+   "英吉利海峡近岸"
+  ],
+  "source": "ovh.com官方；zhujiceping.com"
+ },
+ {
+  "name": "OVHcloud 巴黎数据中心",
+  "country": "法国",
+  "country_code": "FR",
+  "city": "巴黎",
+  "lon": 2.3522,
+  "lat": 48.8566,
+  "year": null,
+  "operator": "OVHcloud",
+  "operator_type": "互联网云厂商",
+  "scale": "OVHcloud巴黎区域节点",
+  "features": [
+   "欧洲本土云",
+   "城市内节点"
+  ],
+  "source": "eco.ovhcloud.com（建成年份待核实）"
+ },
+ {
+  "name": "Equinix 巴黎 PA 系列（IBX）",
+  "country": "法国",
+  "country_code": "FR",
+  "city": "巴黎",
+  "lon": 2.3522,
+  "lat": 48.8566,
+  "year": null,
+  "operator": "Equinix",
+  "operator_type": "第三方IDC",
+  "scale": "Equinix巴黎多个IBX机房（PA系列）",
+  "features": [
+   "网络互联",
+   "金融行业客户",
+   "运营商中立"
+  ],
+  "source": "equinix.com（建成年份待核实）"
+ },
+ {
+  "name": "Interxion（Digital Realty）巴黎园区",
+  "country": "法国",
+  "country_code": "FR",
+  "city": "巴黎",
+  "lon": 2.3522,
+  "lat": 48.8566,
+  "year": null,
+  "operator": "Digital Realty/Interxion",
+  "operator_type": "第三方IDC",
+  "scale": "巴黎最大的IDC集群之一，多栋设施，持续扩建",
+  "features": [
+   "多设施园区",
+   "法国网络枢纽",
+   "扩建中"
+  ],
+  "source": "interxion.com（建成年份待核实）"
+ },
+ {
+  "name": "Google 埃姆斯哈文数据中心（Eemshaven）",
+  "country": "荷兰",
+  "country_code": "NL",
+  "city": "埃姆斯哈文（格罗宁根）",
+  "lon": 6.8323,
+  "lat": 53.4508,
+  "year": 2016,
+  "operator": "Google/谷歌",
+  "operator_type": "互联网云厂商",
+  "scale": "2016年12月启用，一期投资约6亿欧元，多次扩建后约400MW",
+  "features": [
+   "100%可再生能源",
+   "沿海风能",
+   "多次扩建"
+  ],
+  "source": "datacenters.google；blog.google（2016-12-06）"
+ },
+ {
+  "name": "Azure West Europe（阿姆斯特丹）",
+  "country": "荷兰",
+  "country_code": "NL",
+  "city": "阿姆斯特丹",
+  "lon": 4.9041,
+  "lat": 52.3676,
+  "year": 2014,
+  "operator": "Microsoft/微软",
+  "operator_type": "互联网云厂商",
+  "scale": "Azure最繁忙的欧洲区域之一，多数据中心",
+  "features": [
+   "欧洲核心区域",
+   "高可用",
+   "多可用区"
+  ],
+  "source": "azure.microsoft.com"
+ },
+ {
+  "name": "NorthC 数据中心（埃因霍温园区）",
+  "country": "荷兰",
+  "country_code": "NL",
+  "city": "埃因霍温",
+  "lon": 5.4697,
+  "lat": 51.4416,
+  "year": null,
+  "operator": "NorthC",
+  "operator_type": "第三方IDC",
+  "scale": "荷兰本土最大IDC运营商之一，全国多城市设施（2019年品牌成立）",
+  "features": [
+   "荷兰本土IDC",
+   "可持续能源",
+   "多节点"
+  ],
+  "source": "northcdatacenters.nl（建成年份待核实）"
+ },
+ {
+  "name": "Equinix 阿姆斯特丹 AM 系列",
+  "country": "荷兰",
+  "country_code": "NL",
+  "city": "阿姆斯特丹",
+  "lon": 4.9041,
+  "lat": 52.3676,
+  "year": null,
+  "operator": "Equinix",
+  "operator_type": "第三方IDC",
+  "scale": "Equinix阿姆斯特丹多个IBX机房，AM5位于市中心",
+  "features": [
+   "AMS-IX接入",
+   "欧洲网络枢纽",
+   "运营商中立"
+  ],
+  "source": "equinix.com；peeringdb.com（建成年份待核实）"
+ },
+ {
+  "name": "Interxion（Digital Realty）阿姆斯特丹园区",
+  "country": "荷兰",
+  "country_code": "NL",
+  "city": "阿姆斯特丹",
+  "lon": 4.9041,
+  "lat": 52.3676,
+  "year": null,
+  "operator": "Digital Realty/Interxion",
+  "operator_type": "第三方IDC",
+  "scale": "Science Park园区多栋设施（AMS系列）",
+  "features": [
+   "AMS-IX接入",
+   "云互联",
+   "大型园区"
+  ],
+  "source": "interxion.com（建成年份待核实）"
+ },
+ {
+  "name": "AWS 都柏林区域（eu-west-1）",
+  "country": "爱尔兰",
+  "country_code": "IE",
+  "city": "都柏林",
+  "lon": -6.2603,
+  "lat": 53.3498,
+  "year": 2007,
+  "operator": "AWS/亚马逊",
+  "operator_type": "互联网云厂商",
+  "scale": "AWS欧洲首个区域（2007年12月），3个可用区，AWS欧洲最大区域之一",
+  "features": [
+   "欧洲首个AWS区域",
+   "最大欧洲枢纽",
+   "3可用区"
+  ],
+  "source": "aws.amazon.com区域列表"
+ },
+ {
+  "name": "Microsoft 都柏林数据中心（Grange Castle）",
+  "country": "爱尔兰",
+  "country_code": "IE",
+  "city": "都柏林",
+  "lon": -6.2603,
+  "lat": 53.3498,
+  "year": 2009,
+  "operator": "Microsoft/微软",
+  "operator_type": "互联网云厂商",
+  "scale": "大型园区，微软欧洲最早的自有数据中心之一（2009年9月启用）",
+  "features": [
+   "欧洲最早大型DC之一",
+   "自然通风散热",
+   "大型园区"
+  ],
+  "source": "rte.ie/news/2009/0924/122172-microsoft/"
+ },
+ {
+  "name": "Google 都柏林数据中心（Profile Park）",
+  "country": "爱尔兰",
+  "country_code": "IE",
+  "city": "都柏林",
+  "lon": -6.2603,
+  "lat": 53.3498,
+  "year": 2012,
+  "operator": "Google/谷歌",
+  "operator_type": "互联网云厂商",
+  "scale": "两期单元：一期2012年投运、二期2016年投运，2018年再次扩建",
+  "features": [
+   "绿色能源",
+   "海外大型园区"
+  ],
+  "source": "xinhuanet.com/english/2018-05/09/c_137165034.htm"
+ },
+ {
+  "name": "Meta Clonee 数据中心（都柏林）",
+  "country": "爱尔兰",
+  "country_code": "IE",
+  "city": "克洛尼（Clonee）",
+  "lon": -6.44,
+  "lat": 53.42,
+  "year": 2016,
+  "operator": "Meta/Facebook",
+  "operator_type": "互联网云厂商",
+  "scale": "Meta（Facebook）欧洲最大园区之一，多个厂房",
+  "features": [
+   "巨型园区",
+   "可再生能源",
+   "高密度算力"
+  ],
+  "source": "siliconrepublic.com"
+ },
+ {
+  "name": "Meta Luleå 数据中心（北极圈）",
+  "country": "瑞典",
+  "country_code": "SE",
+  "city": "吕勒奥（Luleå）",
+  "lon": 22.1567,
+  "lat": 65.5848,
+  "year": 2013,
+  "operator": "Meta/Facebook",
+  "operator_type": "互联网云厂商",
+  "scale": "欧洲最大数据中心之一，多个厂房，全球最节能DC之一",
+  "features": [
+   "北极圈选址",
+   "室外空气冷却",
+   "水电驱动"
+  ],
+  "source": "ncc.com；datacenterknowledge.com"
+ },
+ {
+  "name": "Google 哈米纳数据中心（Hamina）",
+  "country": "芬兰",
+  "country_code": "FI",
+  "city": "哈米纳",
+  "lon": 27.1988,
+  "lat": 60.5698,
+  "year": 2011,
+  "operator": "Google/谷歌",
+  "operator_type": "互联网云厂商",
+  "scale": "利用1950年代废弃造纸厂改造，PUE约1.1",
+  "features": [
+   "海水冷却",
+   "旧造纸厂改造",
+   "超低PUE"
+  ],
+  "source": "fortune.com；baxtel.com"
+ },
+ {
+  "name": "Microsoft Gävle 数据中心（Sweden Central）",
+  "country": "瑞典",
+  "country_code": "SE",
+  "city": "耶夫勒（Gävle）",
+  "lon": 17.1413,
+  "lat": 60.6749,
+  "year": 2021,
+  "operator": "Microsoft/微软",
+  "operator_type": "互联网云厂商",
+  "scale": "Azure瑞典中央区域核心设施，多建筑园区",
+  "features": [
+   "可再生能源",
+   "瑞典首个区域",
+   "低PUE"
+  ],
+  "source": "docs.microsoft.com；local.microsoft.com"
+ },
+ {
+  "name": "AWS 斯德哥尔摩区域（eu-north-1）",
+  "country": "瑞典",
+  "country_code": "SE",
+  "city": "斯德哥尔摩",
+  "lon": 18.0686,
+  "lat": 59.3293,
+  "year": 2018,
+  "operator": "AWS/亚马逊",
+  "operator_type": "互联网云厂商",
+  "scale": "3个可用区组成的云区域，北欧首个AWS区域",
+  "features": [
+   "北欧首个区域",
+   "低碳电网",
+   "3可用区"
+  ],
+  "source": "docs.aws.amazon.com（2018-12-12）"
+ },
+ {
+  "name": "EcoDataCenter Falun（北欧可持续数据中心）",
+  "country": "瑞典",
+  "country_code": "SE",
+  "city": "法伦（Falun）",
+  "lon": 15.6355,
+  "lat": 60.6065,
+  "year": 2017,
+  "operator": "EcoDataCenter",
+  "operator_type": "第三方IDC",
+  "scale": "北欧可持续数据中心先驱，Falun园区自2017年运营，后续扩展至2MW+设施",
+  "features": [
+   "碳中和",
+   "木结构建筑",
+   "HVO生物燃料备用电源"
+  ],
+  "source": "rolls-royce.com（2024-11-14新闻稿）"
+ },
+ {
+  "name": "AWS 苏黎世区域（eu-central-2）",
+  "country": "瑞士",
+  "country_code": "CH",
+  "city": "苏黎世",
+  "lon": 8.5417,
+  "lat": 47.3769,
+  "year": 2022,
+  "operator": "AWS/亚马逊",
+  "operator_type": "互联网云厂商",
+  "scale": "3个可用区组成的云区域",
+  "features": [
+   "瑞士数据主权",
+   "3可用区",
+   "<5ms超低延迟"
+  ],
+  "source": "docs.aws.amazon.com（2022-11-08）"
+ },
+ {
+  "name": "Google Cloud 苏黎世区域（europe-west6）",
+  "country": "瑞士",
+  "country_code": "CH",
+  "city": "苏黎世",
+  "lon": 8.5417,
+  "lat": 47.3769,
+  "year": 2018,
+  "operator": "Google/谷歌",
+  "operator_type": "互联网云厂商",
+  "scale": "Google Cloud欧洲第6个区域",
+  "features": [
+   "欧洲第六区",
+   "数据驻留瑞士",
+   "高安全标准"
+  ],
+  "source": "datacenters.google；cloud.google.com"
+ },
+ {
+  "name": "AWS 米兰区域（eu-south-1）",
+  "country": "意大利",
+  "country_code": "IT",
+  "city": "米兰",
+  "lon": 9.19,
+  "lat": 45.4642,
+  "year": 2020,
+  "operator": "AWS/亚马逊",
+  "operator_type": "互联网云厂商",
+  "scale": "3个可用区组成的云区域",
+  "features": [
+   "南欧区域",
+   "3可用区",
+   "意大利数据驻留"
+  ],
+  "source": "docs.aws.amazon.com（2020-04-27）"
+ },
+ {
+  "name": "Microsoft 米兰数据中心（Azure Italy North）",
+  "country": "意大利",
+  "country_code": "IT",
+  "city": "米兰",
+  "lon": 9.19,
+  "lat": 45.4642,
+  "year": 2021,
+  "operator": "Microsoft/微软",
+  "operator_type": "互联网云厂商",
+  "scale": "Azure意大利首个云区域，3个可用区",
+  "features": [
+   "意大利首个区域",
+   "3可用区",
+   "数据主权"
+  ],
+  "source": "azure.microsoft.com；local.microsoft.com"
+ },
+ {
+  "name": "AWS 西班牙区域（eu-south-2，阿拉贡）",
+  "country": "西班牙",
+  "country_code": "ES",
+  "city": "萨拉戈萨（El Burgo de Ebro）",
+  "lon": -0.749,
+  "lat": 41.571,
+  "year": 2022,
+  "operator": "AWS/亚马逊",
+  "operator_type": "互联网云厂商",
+  "scale": "3个可用区组成的云区域，阿拉贡自治区多设施",
+  "features": [
+   "3可用区",
+   "可再生能源",
+   "埃布罗河畔"
+  ],
+  "source": "aboutamazon.com；docs.aws.amazon.com"
+ },
+ {
+  "name": "Microsoft 马德里数据中心（Spain Central）",
+  "country": "西班牙",
+  "country_code": "ES",
+  "city": "马德里",
+  "lon": -3.7038,
+  "lat": 40.4168,
+  "year": 2024,
+  "operator": "Microsoft/微软",
+  "operator_type": "互联网云厂商",
+  "scale": "Azure西班牙首个云区域（3可用区），马德里大区多设施",
+  "features": [
+   "西班牙首个区域",
+   "AI经济",
+   "3可用区"
+  ],
+  "source": "news.microsoft.com（2024-06-11启用）"
+ },
+ {
+  "name": "Yandex 萨索沃数据中心（Sasovo）",
+  "country": "俄罗斯",
+  "country_code": "RU",
+  "city": "萨索沃",
+  "lon": 41.9167,
+  "lat": 54.35,
+  "year": 2014,
+  "operator": "Yandex",
+  "operator_type": "互联网云厂商",
+  "scale": "投运时为俄罗斯最大DC，数万台服务器，光纤直连莫斯科",
+  "features": [
+   "俄罗斯最大之一",
+   "光纤直连莫斯科",
+   "自建"
+  ],
+  "source": "tadviser.com"
+ },
+ {
+  "name": "Yandex 卡卢加数据中心（Kaluga，规划）",
+  "country": "俄罗斯",
+  "country_code": "RU",
+  "city": "卡卢加",
+  "lon": 36.2612,
+  "lat": 54.5138,
+  "year": null,
+  "operator": "Yandex",
+  "operator_type": "互联网云厂商",
+  "scale": "规划63MW、130,000平方米、3,800+机架（2022年宣布，将成为Yandex最大DC）",
+  "features": [
+   "规划中",
+   "63MW",
+   "俄最大规划DC"
+  ],
+  "source": "baijiahao.baidu.com（2022年宣布，启用年份待核实）"
+ },
+ {
+  "name": "Yandex 莫斯科数据中心",
+  "country": "俄罗斯",
+  "country_code": "RU",
+  "city": "莫斯科",
+  "lon": 37.6173,
+  "lat": 55.7558,
+  "year": null,
+  "operator": "Yandex",
+  "operator_type": "互联网云厂商",
+  "scale": "Yandex首都核心设施，莫斯科一号园区多次扩建",
+  "features": [
+   "首都枢纽",
+   "扩建中"
+  ],
+  "source": "jfopt.cn（建成年份待核实）"
+ },
+ {
+  "name": "VK（原Mail.ru）莫斯科数据中心",
+  "country": "俄罗斯",
+  "country_code": "RU",
+  "city": "莫斯科",
+  "lon": 37.6173,
+  "lat": 55.7558,
+  "year": null,
+  "operator": "VK",
+  "operator_type": "互联网云厂商",
+  "scale": "VK旗下多个数据中心（莫斯科/圣彼得堡），承载VK社交平台及云业务",
+  "features": [
+   "俄罗斯最大社交平台",
+   "自建DC"
+  ],
+  "source": "vk.com/about（建成年份待核实）"
+ },
+ {
+  "name": "Google Cloud 华沙区域（europe-central2）",
+  "country": "波兰",
+  "country_code": "PL",
+  "city": "华沙",
+  "lon": 21.0122,
+  "lat": 52.2297,
+  "year": 2021,
+  "operator": "Google/谷歌",
+  "operator_type": "互联网云厂商",
+  "scale": "Google Cloud中欧区域，3个可用区",
+  "features": [
+   "中欧区域",
+   "3可用区",
+   "波兰数据驻留"
+  ],
+  "source": "cloud.google.com"
+ },
+ {
+  "name": "Microsoft 华沙数据中心（Poland Central）",
+  "country": "波兰",
+  "country_code": "PL",
+  "city": "华沙",
+  "lon": 21.0122,
+  "lat": 52.2297,
+  "year": 2023,
+  "operator": "Microsoft/微软",
+  "operator_type": "互联网云厂商",
+  "scale": "Azure波兰首个云区域，3个可用区",
+  "features": [
+   "波兰首个区域",
+   "3可用区",
+   "中欧数据主权"
+  ],
+  "source": "azure.microsoft.com（Poland Central，2023年启用）"
+ },
+ {
+  "name": "Digital Realty（Interxion）维也纳数据中心",
+  "country": "奥地利",
+  "country_code": "AT",
+  "city": "维也纳",
+  "lon": 16.3738,
+  "lat": 48.2082,
+  "year": null,
+  "operator": "Digital Realty/Interxion",
+  "operator_type": "第三方IDC",
+  "scale": "维也纳主要IDC设施之一，中欧网络枢纽",
+  "features": [
+   "中欧枢纽",
+   "运营商中立",
+   "金融行业客户"
+  ],
+  "source": "digitalrealty.com；interxion.com（建成年份待核实）"
+ },
+ {
+  "name": "OVHcloud 华沙数据中心",
+  "country": "波兰",
+  "country_code": "PL",
+  "city": "华沙",
+  "lon": 21.0122,
+  "lat": 52.2297,
+  "year": null,
+  "operator": "OVHcloud",
+  "operator_type": "互联网云厂商",
+  "scale": "OVHcloud中欧节点之一",
+  "features": [
+   "欧洲本土云",
+   "中欧节点"
+  ],
+  "source": "eco.ovhcloud.com（建成年份待核实）"
+ },
+ {
+  "name": "AWS 亚太（孟买）区域 (ap-south-1)",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "孟买",
+  "lon": 72.8777,
+  "lat": 19.076,
+  "year": 2016,
+  "operator": "Amazon Web Services",
+  "operator_type": "互联网云厂商",
+  "scale": "3 个可用区，多座可用区级数据中心（具体 MW 未公开）",
+  "features": [
+   "印度首个 AWS 区域",
+   "2019 年扩展第三可用区",
+   "超大规模云基础设施"
+  ],
+  "source": "AWS官方《AWS Regions in India》https://aws.amazon.com/local/india/"
+ },
+ {
+  "name": "AWS 亚太（海得拉巴）区域 (ap-south-2)",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "海得拉巴",
+  "lon": 78.4867,
+  "lat": 17.385,
+  "year": 2023,
+  "operator": "Amazon Web Services",
+  "operator_type": "互联网云厂商",
+  "scale": "3 个可用区（具体 MW 未公开）",
+  "features": [
+   "AWS 印度第二区域",
+   "2023 年 1 月正式启动",
+   "灾备与本地化部署"
+  ],
+  "source": "AWS区域文档历史 https://docs.aws.amazon.com/zh_cn/global-infrastructure/latest/regions/doc-history.html"
+ },
+ {
+  "name": "Microsoft Azure 印度西部区域（孟买）",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "孟买",
+  "lon": 72.8777,
+  "lat": 19.076,
+  "year": 2015,
+  "operator": "Microsoft Azure",
+  "operator_type": "互联网云厂商",
+  "scale": "多座数据中心（具体 MW 未公开）",
+  "features": [
+   "印度首个公共云本地区域（2015 年）",
+   "首个在印度落地的国际公有云"
+  ],
+  "source": "Microsoft新闻稿 https://news.microsoft.com/en-in/"
+ },
+ {
+  "name": "Microsoft Azure 印度中部区域（浦那）",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "浦那",
+  "lon": 73.8567,
+  "lat": 18.5204,
+  "year": 2021,
+  "operator": "Microsoft Azure",
+  "operator_type": "互联网云厂商",
+  "scale": "多座数据中心（具体 MW 未公开）",
+  "features": [
+   "2021 年启用的第二印度区域",
+   "支持数据驻留与合规"
+  ],
+  "source": "Microsoft数据中心社群 http://local.microsoft.com/communities/asia-pacific/india-hyderabad-and-pune/"
+ },
+ {
+  "name": "Microsoft Azure 印度南部区域（金奈）",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "金奈",
+  "lon": 80.2707,
+  "lat": 13.0827,
+  "year": 2021,
+  "operator": "Microsoft Azure",
+  "operator_type": "互联网云厂商",
+  "scale": "多座数据中心（具体 MW 未公开）",
+  "features": [
+   "2021 年启用",
+   "与浦那区域互为灾备配对"
+  ],
+  "source": "Microsoft Learn https://learn.microsoft.com/zh-cn/azure/reliability/availability-zones-region-support"
+ },
+ {
+  "name": "Microsoft Azure 印度中南部区域（海得拉巴）",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "海得拉巴",
+  "lon": 78.4867,
+  "lat": 17.385,
+  "year": 2026,
+  "operator": "Microsoft Azure",
+  "operator_type": "互联网云厂商",
+  "scale": "微软印度最大数据中心，AI 大规模算力（MW 待核实）",
+  "features": [
+   "微软印度最大数据中心",
+   "2026 年中期投用",
+   "支持 Azure 与 Copilot AI 需求"
+  ],
+  "source": "in.mofcom.gov.cn；Microsoft News https://news.microsoft.com/source/asia/features/"
+ },
+ {
+  "name": "Google Cloud 孟买区域 (asia-south1)",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "孟买",
+  "lon": 72.8777,
+  "lat": 19.076,
+  "year": 2017,
+  "operator": "Google Cloud",
+  "operator_type": "互联网云厂商",
+  "scale": "3 个可用区（具体 MW 未公开）",
+  "features": [
+   "Google 印度首个云区域",
+   "2017 年底投用"
+  ],
+  "source": "xueshu.baidu.com《Pc Quest》2017 年报道"
+ },
+ {
+  "name": "Google Cloud 德里 NCR 区域 (asia-south2)",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "德里",
+  "lon": 77.209,
+  "lat": 28.6139,
+  "year": 2021,
+  "operator": "Google Cloud",
+  "operator_type": "互联网云厂商",
+  "scale": "3 个可用区（具体 MW 未公开）",
+  "features": [
+   "Google 印度第二区域",
+   "2021 年 7 月启用",
+   "与孟买构成国内灾备"
+  ],
+  "source": "FoneArena https://www.fonearena.com/blog/344098/google-india-google-cloud-region-delhi-ncr.html"
+ },
+ {
+  "name": "Yotta NM1 数据中心园区（Navi Mumbai）",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "纳维孟买",
+  "lon": 73.0833,
+  "lat": 19.0298,
+  "year": 2020,
+  "operator": "Yotta Data Services（Hiranandani 集团）",
+  "operator_type": "第三方IDC",
+  "scale": "52 MW IT 负载，首批 9,000 机架，园区总规划 160 MW / 3 万机架",
+  "features": [
+   "Uptime Tier IV 认证",
+   "印度首个 Tier IV 数据中心",
+   "AI/GPU 算力（Shakti Cloud，NVIDIA 合作）"
+  ],
+  "source": "Yotta官网 https://colocation.yotta.com/data-center/nm1-data-center-in-mumbai-maharashtra/"
+ },
+ {
+  "name": "Yotta D1 数据中心（Greater Noida，德里 NCR）",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "大诺伊达",
+  "lon": 77.504,
+  "lat": 28.4744,
+  "year": 2020,
+  "operator": "Yotta Data Services",
+  "operator_type": "第三方IDC",
+  "scale": "20 英亩园区，6 栋建筑，约 2,500 机架（首批）",
+  "features": [
+   "德里 NCR 首个超大规模园区",
+   "Tier III/IV 设计"
+  ],
+  "source": "Yotta官网 https://colocation.yotta.com/data-center/"
+ },
+ {
+  "name": "CtrlS 孟买园区（DC1/DC2，Chandivali）",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "孟买",
+  "lon": 72.8806,
+  "lat": 19.1177,
+  "year": null,
+  "operator": "CtrlS Datacenters",
+  "operator_type": "第三方IDC",
+  "scale": "DC1+DC2 合计 5,555 机架，42 MW 电力；园区含 DC1-DC5 五栋在建/运营建筑",
+  "features": [
+   "Rated-4（Tier IV）认证",
+   "印度首个 Tier IV 运营商",
+   "99.995% SLA"
+  ],
+  "source": "CtrlS官网 https://www.ctrls.com/datacenter-mumbai/；Baxtel https://baxtel.com/data-center/ctrls-mumbai-campus（建成年份待核实）"
+ },
+ {
+  "name": "CtrlS 海得拉巴 DC1（PTDC）",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "海得拉巴",
+  "lon": 78.4867,
+  "lat": 17.385,
+  "year": 2008,
+  "operator": "CtrlS Datacenters",
+  "operator_type": "第三方IDC",
+  "scale": "1,152 机架（4 MW）",
+  "features": [
+   "印度首个 Rated-4/Tier IV 数据中心（2008 年）",
+   "CtrlS 总部所在地"
+  ],
+  "source": "Baxtel https://baxtel.com/data-center/ctrls-hyderabad"
+ },
+ {
+  "name": "AdaniConneX 金奈 1 数据中心（SIPCOT IT Park）",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "金奈",
+  "lon": 80.2707,
+  "lat": 13.0827,
+  "year": 2022,
+  "operator": "AdaniConneX（Adani Enterprises 与 EdgeConneX 合资）",
+  "operator_type": "第三方IDC",
+  "scale": "一期 17 MW，满配 33 MW IT 负载",
+  "features": [
+   "AdaniConneX 旗舰园区",
+   "2022 年 11 月开业",
+   "印度首个按 Uptime 标准建设园区之一"
+  ],
+  "source": "AdaniConneX新闻稿 https://www.adaniconnex.com/data-centers"
+ },
+ {
+  "name": "AdaniConneX 海得拉巴园区",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "海得拉巴",
+  "lon": 78.4867,
+  "lat": 17.385,
+  "year": null,
+  "operator": "AdaniConneX",
+  "operator_type": "第三方IDC",
+  "scale": "规划 IT 负载 600 MW（Pargi Road 站点，一期 100 MW）",
+  "features": [
+   "印度最大披露容量目标之一",
+   "在建园区"
+  ],
+  "source": "Datacenters.com https://www.datacenters.com/adaniconnex-hyderabad（建成年份待核实）"
+ },
+ {
+  "name": "Nxtra by Airtel 金奈超大规模数据中心",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "金奈",
+  "lon": 80.2707,
+  "lat": 13.0827,
+  "year": 2021,
+  "operator": "Nxtra Data Limited（Bharti Airtel 子公司）",
+  "operator_type": "电信运营商",
+  "scale": "38 MW，超大规模园区",
+  "features": [
+   "2021 年 11 月启用",
+   "印度首个部署燃料电池技术的数据中心",
+   "12 个大型 DC + 120+ 边缘节点网络"
+  ],
+  "source": "Airtel新闻稿 https://www.airtel.in/press-release/11-2021/"
+ },
+ {
+  "name": "Nxtra by Airtel 孟买（Mahape）数据中心",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "孟买",
+  "lon": 72.8777,
+  "lat": 19.076,
+  "year": null,
+  "operator": "Nxtra Data Limited",
+  "operator_type": "电信运营商",
+  "scale": "待核实（孟买核心节点）",
+  "features": [
+   "Airtel 全国 12 个大型 DC 之一",
+   "连接印度最大 IX 生态"
+  ],
+  "source": "Nxtra官网 https://www.nxtra.in/（建成年份待核实）"
+ },
+ {
+  "name": "Equinix MB1（孟买，Chandivali）",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "孟买",
+  "lon": 72.9014,
+  "lat": 19.1094,
+  "year": 2021,
+  "operator": "Equinix（收购 GPX India）",
+  "operator_type": "第三方IDC",
+  "scale": "约 1,000+ 机柜（待核实），载波中立互联",
+  "features": [
+   "印度唯一同时托管 AWS/Google Cloud 直连节点的 DC",
+   "2021 年完成 GPX 收购",
+   "MB1/MB2 形成校园"
+  ],
+  "source": "Equinix官网 https://www.equinix.com/data-centers/asia-pacific-colocation/india-colocation/mumbai-data-centers/mb1"
+ },
+ {
+  "name": "Equinix MB3（孟买，AI-ready）",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "孟买",
+  "lon": 72.9014,
+  "lat": 19.1094,
+  "year": 2026,
+  "operator": "Equinix",
+  "operator_type": "第三方IDC",
+  "scale": "满配 4,150+ 机柜",
+  "features": [
+   "2026 年 4 月启用",
+   "AI 就绪、高密度部署",
+   "与 MB1/MB2 组成 1.5km 园区"
+  ],
+  "source": "Equinix新闻稿 https://newsroom.equinix.com/2026-04-08/"
+ },
+ {
+  "name": "Equinix CN1（金奈，Siruseri）",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "金奈",
+  "lon": 80.2707,
+  "lat": 13.0827,
+  "year": 2025,
+  "operator": "Equinix",
+  "operator_type": "第三方IDC",
+  "scale": "近 6 英亩园区（机柜数待核实）",
+  "features": [
+   "Equinix 金奈首个 IBX",
+   "2025 年 9 月启用",
+   "与孟买园区互联"
+  ],
+  "source": "Nasdaq/Equinix新闻 https://www.nasdaq.com/articles/equinix-opens-cn1-data-center-chennai-boost-expansion"
+ },
+ {
+  "name": "STT Global Data Centres 印度（孟买）",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "孟买",
+  "lon": 72.8777,
+  "lat": 19.076,
+  "year": null,
+  "operator": "ST Telemedia Global Data Centres (India)",
+  "operator_type": "第三方IDC",
+  "scale": "印度 5 个运营站点（孟买/金奈/德里等），总计约 100 MW（待核实）",
+  "features": [
+   "与 Tata Communications 合资",
+   "印度主要批发/托管运营商",
+   "孟买为最大节点"
+  ],
+  "source": "STT GDC官网 https://www.sttelemediagdc.com/（建成年份待核实）"
+ },
+ {
+  "name": "Sify Technologies 孟买数据中心（Vashi/Airoli/Rabale）",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "孟买",
+  "lon": 72.8777,
+  "lat": 19.076,
+  "year": null,
+  "operator": "Sify Technologies",
+  "operator_type": "第三方IDC",
+  "scale": "孟买可提供 15,000+ 机架；全国 12 个中心 190 MW（2024 年）",
+  "features": [
+   "印度最早的数据中心运营商之一（25 年经验）",
+   "AI 就绪、液冷支持"
+  ],
+  "source": "Sify官网 https://www.sifytechnologies.com/data-center/（建成年份待核实）"
+ },
+ {
+  "name": "Reliance Jio 数据中心（孟买）",
+  "country": "印度",
+  "country_code": "IN",
+  "city": "孟买",
+  "lon": 72.8777,
+  "lat": 19.076,
+  "year": null,
+  "operator": "Reliance Jio Infocomm",
+  "operator_type": "电信运营商",
+  "scale": "Jio 全国多座自建 DC；印度总体规划超大规模（具体 MW 待核实）",
+  "features": [
+   "印度最大电信运营商自营 DC 网络",
+   "2026 年与 Meta 合作建设 AI 数据中心",
+   "覆盖孟买/海得拉巴/古吉拉特等"
+  ],
+  "source": "GlobalData公司档案 https://www.globaldata.com/company-profile/Reliance-Industries-Ltd/（建成年份待核实）"
+ },
+ {
+  "name": "AWS 欧洲（伦敦）区域 (eu-west-2)",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "伦敦",
+  "lon": -0.1278,
+  "lat": 51.5074,
+  "year": 2016,
+  "operator": "Amazon Web Services",
+  "operator_type": "互联网云厂商",
+  "scale": "3 个可用区（具体 MW 未公开）",
+  "features": [
+   "2016 年 12 月启用",
+   "覆盖西伦敦走廊（卢顿/泰晤士河谷方向）"
+  ],
+  "source": "AWS全球基础设施 https://aws.amazon.com/about-aws/global-infrastructure/"
+ },
+ {
+  "name": "Microsoft Azure UK South 区域（伦敦）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "伦敦",
+  "lon": -0.1278,
+  "lat": 51.5074,
+  "year": 2016,
+  "operator": "Microsoft Azure",
+  "operator_type": "互联网云厂商",
+  "scale": "多座数据中心（具体 MW 未公开）",
+  "features": [
+   "2016 年全面可用",
+   "与 UK West（卡迪夫）构成配对区域",
+   "英国最大云区域之一"
+  ],
+  "source": "Microsoft UK新闻 https://news.microsoft.com/en-gb/2017/08/02/"
+ },
+ {
+  "name": "Google Cloud 伦敦区域 (europe-west2)",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "伦敦",
+  "lon": -0.1278,
+  "lat": 51.5074,
+  "year": 2017,
+  "operator": "Google Cloud",
+  "operator_type": "互联网云厂商",
+  "scale": "3 个可用区（具体 MW 未公开）",
+  "features": [
+   "2017 年 7 月启用",
+   "英国唯一 GCP 区域"
+  ],
+  "source": "Silicon UK https://www.silicon.co.uk/cloud/google-data-centre-london-217269"
+ },
+ {
+  "name": "Google Waltham Cross 数据中心（赫特福德郡）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "沃尔瑟姆克罗斯",
+  "lon": -0.0376,
+  "lat": 51.6866,
+  "year": 2025,
+  "operator": "Google",
+  "operator_type": "互联网云厂商",
+  "scale": "33 英亩园区，10 亿美元投资（MW 待核实）",
+  "features": [
+   "Google 自建英国 DC",
+   "2025 年启用",
+   "20 亿英镑英国投资计划一部分"
+  ],
+  "source": "Google数据中心地图 https://datacenters.google/locations/waltham-cross/"
+ },
+ {
+  "name": "Equinix LD4/LD5 伦敦（Slough 园区）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "斯劳",
+  "lon": -0.6355,
+  "lat": 51.5238,
+  "year": null,
+  "operator": "Equinix",
+  "operator_type": "第三方IDC",
+  "scale": "LD4+LD5 为 Slough 园区核心，2026 年拟投资 8 亿英镑扩 80 MW",
+  "features": [
+   "伦敦 Slough 走廊最大互联枢纽",
+   "LD4 为英国最早大型 IBX 之一",
+   "多栋校园式布局"
+  ],
+  "source": "Equinix官网 https://www.equinix.com/；PeeringDB http://www.peeringdb.com/fac/399（建成年份待核实）"
+ },
+ {
+  "name": "Digital Realty 伦敦园区（Slough/西伦敦）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "斯劳",
+  "lon": -0.595,
+  "lat": 51.5105,
+  "year": null,
+  "operator": "Digital Realty",
+  "operator_type": "第三方IDC",
+  "scale": "伦敦最大数据中心空间供应商之一，多园区合计数百 MW（待核实）",
+  "features": [
+   "通过 Interxion 品牌运营伦敦多站点",
+   "覆盖 Slough/Reading/伦敦市中心"
+  ],
+  "source": "Digital Realty官网 https://www.digitalrealty.com/data-centers/emea/london/（建成年份待核实）"
+ },
+ {
+  "name": "Iron Mountain 伦敦数据中心（LON-1/2/3，Slough）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "斯劳",
+  "lon": -0.595,
+  "lat": 51.5105,
+  "year": null,
+  "operator": "Iron Mountain Data Centers",
+  "operator_type": "第三方IDC",
+  "scale": "总计 40,000 m²，61 MW",
+  "features": [
+   "Slough 走廊核心位置",
+   "原 Digital Realty 资产，Iron Mountain 收购",
+   "LON-1 正升级 3.9MW 新容量"
+  ],
+  "source": "Iron Mountain官网 https://www.ironmountain.com/data-centers/locations/london-data-center（建成年份待核实）"
+ },
+ {
+  "name": "Virtus Data Centres LONDON4-10（Stockley Park，海斯）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "海斯",
+  "lon": -0.4443,
+  "lat": 51.5146,
+  "year": 2011,
+  "operator": "Virtus Data Centres（ST Telemedia GDC 子公司）",
+  "operator_type": "第三方IDC",
+  "scale": "园区可用 165 MW，已运营 97 MW；LONDON6/10 等陆续启用",
+  "features": [
+   "英国最大数据中心园区",
+   "STT GDC 于 2017 年收购",
+   "2024 年宣布 100MW+ 新园区扩建"
+  ],
+  "source": "Virtus官网 https://virtusdatacentres.com/locations/uk/london/stockley-park-campus"
+ },
+ {
+  "name": "Ark Data Centres（Slough 园区）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "斯劳",
+  "lon": -0.595,
+  "lat": 51.5105,
+  "year": 2010,
+  "operator": "Ark Data Centres",
+  "operator_type": "第三方IDC",
+  "scale": "从 2010 年 800 kW 起步，规划 2030 年达 446 MW",
+  "features": [
+   "英国政府级安全（Crown Hosting JV）",
+   "英政府数据中心核心供应商",
+   "模块化、零净耗能设计"
+  ],
+  "source": "Ark官网 https://www.ark-d-c.com/about-us"
+ },
+ {
+  "name": "Global Switch 伦敦东区（London Docklands）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "伦敦",
+  "lon": -0.0238,
+  "lat": 51.5053,
+  "year": 2002,
+  "operator": "Global Switch",
+  "operator_type": "第三方IDC",
+  "scale": "11 层 45 万 sq ft 净技术空间，约 87 MW",
+  "features": [
+   "2002 年开业时为欧洲最大专用 DC",
+   "伦敦 Docklands 互联核心",
+   "金融区低延迟"
+  ],
+  "source": "Colo-X https://www.colo-x.com/data-centre/global-switch-london-east/"
+ },
+ {
+  "name": "Kao Data 伦敦园区（Harlow，London One）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "哈洛",
+  "lon": 0.1105,
+  "lat": 51.7854,
+  "year": 2018,
+  "operator": "Kao Data",
+  "operator_type": "第三方IDC",
+  "scale": "园区规划 35 MW，London One 首期 8.8 MW",
+  "features": [
+   "AI/超算专用设计",
+   "间接蒸发冷却",
+   "2024 年第二栋 10MW 设施投运"
+  ],
+  "source": "Kao Data官网 https://kaodata.com/；中国IDC圈 https://www.idcquan.com/gjzx/136856.shtml"
+ },
+ {
+  "name": "Meta 英国数据中心（伦敦，租用/新建）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "伦敦",
+  "lon": -0.1278,
+  "lat": 51.5074,
+  "year": null,
+  "operator": "Meta Platforms",
+  "operator_type": "互联网云厂商",
+  "scale": "以租用第三方容量为主（待核实）",
+  "features": [
+   "Meta 在英主要依赖租用/批发容量",
+   "欧洲 AI 基础设施扩张"
+  ],
+  "source": "GlobalData Reliance档案 https://www.globaldata.com/company-profile/Reliance-Industries-Ltd/（建成年份待核实）"
+ },
+ {
+  "name": "Daisy 集团数据中心（Nelson，兰开夏）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "纳尔逊",
+  "lon": -2.2134,
+  "lat": 53.8358,
+  "year": null,
+  "operator": "Daisy Group / Daisy Communications",
+  "operator_type": "本地企业",
+  "scale": "3 个数据中心，共 1,500+ 机架",
+  "features": [
+   "英国本土 MSP/云服务商",
+   "2022 年数据中心业务并入 Asanti",
+   "兰开夏总部"
+  ],
+  "source": "DatacenterPlatform https://datacenterplatform.com/data-centers/daisy-communications/（建成年份待核实）"
+ },
+ {
+  "name": "Redcentric 数据中心（约克郡/伦敦）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "哈罗盖特",
+  "lon": -1.5418,
+  "lat": 53.9921,
+  "year": null,
+  "operator": "Redcentric",
+  "operator_type": "本地企业",
+  "scale": "全国多站点（伦敦/Reading/Byfleet/约克郡等），合计约 20 MW 级（待核实）",
+  "features": [
+   "1997 年成立",
+   "英国本土 IT 托管服务商",
+   "2025 年 10 月出售数据中心业务给 Stellanor"
+  ],
+  "source": "Redcentric官网 https://www.redcentricplc.com/（建成年份待核实）"
+ },
+ {
+  "name": "NextDC 英国（伦敦）",
+  "country": "英国",
+  "country_code": "GB",
+  "city": "伦敦",
+  "lon": -0.1278,
+  "lat": 51.5074,
+  "year": null,
+  "operator": "NextDC (ASX: NXT)",
+  "operator_type": "第三方IDC",
+  "scale": "待核实",
+  "features": [
+   "澳大利亚上市数据中心运营商",
+   "计划进入英国/伦敦市场",
+   "AI 就绪数据中心"
+  ],
+  "source": "NextDC官网 https://www.nextdc.com/about-us（建成年份待核实）"
+ },
+ {
+  "name": "AWS 悉尼区域（ap-southeast-2）",
+  "country": "澳大利亚",
+  "country_code": "AU",
+  "city": "悉尼",
+  "lon": 151.2093,
+  "lat": -33.8688,
+  "year": 2012,
+  "operator": "Amazon Web Services",
+  "operator_type": "互联网云厂商",
+  "scale": "3个可用区（多数据中心集群），区域级规模待核实",
+  "features": [
+   "AWS在澳大利亚首个区域",
+   "3个可用区",
+   "服务全澳及亚太客户"
+  ],
+  "source": "AWS官方 https://aws.amazon.com/about-aws/global-infrastructure/regions_az/"
+ },
+ {
+  "name": "AWS 墨尔本区域（ap-southeast-4）",
+  "country": "澳大利亚",
+  "country_code": "AU",
+  "city": "墨尔本",
+  "lon": 144.9631,
+  "lat": -37.8136,
+  "year": 2023,
+  "operator": "Amazon Web Services",
+  "operator_type": "互联网云厂商",
+  "scale": "3个可用区，区域级规模待核实",
+  "features": [
+   "AWS在澳第二个区域",
+   "2020年宣布，2023年正式开服",
+   "支持数据驻留需求"
+  ],
+  "source": "AWS官方 https://aws.amazon.com/local/"
+ },
+ {
+  "name": "Azure 澳大利亚中部（堪培拉）",
+  "country": "澳大利亚",
+  "country_code": "AU",
+  "city": "堪培拉",
+  "lon": 149.13,
+  "lat": -35.2809,
+  "year": 2018,
+  "operator": "Microsoft Azure",
+  "operator_type": "互联网云厂商",
+  "scale": "2个可用区（Australia Central & Central 2），区域级规模待核实",
+  "features": [
+   "面向政府及受监管行业的本地云",
+   "与Australia Southeast区域成对",
+   "符合澳大利亚数据中心主权要求"
+  ],
+  "source": "Microsoft Learn https://learn.microsoft.com/en-us/azure/storage/common/redundancy-regions-zrs"
+ },
+ {
+  "name": "Google Cloud 悉尼（australia-southeast1）",
+  "country": "澳大利亚",
+  "country_code": "AU",
+  "city": "悉尼",
+  "lon": 151.2093,
+  "lat": -33.8688,
+  "year": 2017,
+  "operator": "Google Cloud",
+  "operator_type": "互联网云厂商",
+  "scale": "区域级数据中心集群，规模待核实",
+  "features": [
+   "GCP在澳大利亚首个区域",
+   "2017年上线",
+   "3个可用区"
+  ],
+  "source": "Google Cloud区域列表 https://www.ecscoupon.com/4175.html"
+ },
+ {
+  "name": "Google Cloud 墨尔本（australia-southeast2）",
+  "country": "澳大利亚",
+  "country_code": "AU",
+  "city": "墨尔本",
+  "lon": 144.9631,
+  "lat": -37.8136,
+  "year": 2021,
+  "operator": "Google Cloud",
+  "operator_type": "互联网云厂商",
+  "scale": "区域级数据中心集群，规模待核实",
+  "features": [
+   "GCP在澳第二个区域",
+   "2021年上线",
+   "3个可用区"
+  ],
+  "source": "Google Cloud区域列表/xMatters https://www.xmatters.com/trust/security/data-hosting/"
+ },
+ {
+  "name": "NextDC S1（悉尼 Macquarie Park）",
+  "country": "澳大利亚",
+  "country_code": "AU",
+  "city": "悉尼",
+  "lon": 151.1148,
+  "lat": -33.7779,
+  "year": 2013,
+  "operator": "NEXTDC",
+  "operator_type": "第三方IDC",
+  "scale": "初期容量待核实（悉尼首批大型主机托管中心）",
+  "features": [
+   "运营商中立主机托管",
+   "2013年由时任总理特恩布尔主持开业",
+   "Tier III级设施"
+  ],
+  "source": "iTWire http://xueshu.baidu.com/s?wd=paperuri:(117c0p60c72e08s0jk0006e0gv342312)"
+ },
+ {
+  "name": "NextDC M1（墨尔本）",
+  "country": "澳大利亚",
+  "country_code": "AU",
+  "city": "墨尔本",
+  "lon": 144.9631,
+  "lat": -37.8136,
+  "year": 2012,
+  "operator": "NEXTDC",
+  "operator_type": "第三方IDC",
+  "scale": "12MW IT负载（2012年开业时）",
+  "features": [
+   "2012年7月开业",
+   "12MW初始容量",
+   "墨尔本核心数据中心之一"
+  ],
+  "source": "NEXTDC向AEMC提交的报告 https://www.aemc.gov.au/sites/default/files/content/3a831987-5228-4fd6-947d-5a4d1ea57fe5/NEXTDC.pdf"
+ },
+ {
+  "name": "NextDC P1（珀斯）",
+  "country": "澳大利亚",
+  "country_code": "AU",
+  "city": "珀斯",
+  "lon": 115.8605,
+  "lat": -31.9505,
+  "year": null,
+  "operator": "NEXTDC",
+  "operator_type": "第三方IDC",
+  "scale": "待核实",
+  "features": [
+   "西澳大利亚州主要主机托管节点",
+   "运营商中立"
+  ],
+  "source": "NEXTDC官网 https://www.nextdc.com/（建成年份待核实）"
+ },
+ {
+  "name": "Equinix SY3（悉尼 Alexandria）",
+  "country": "澳大利亚",
+  "country_code": "AU",
+  "city": "悉尼",
+  "lon": 151.1929,
+  "lat": -33.9118,
+  "year": 2011,
+  "operator": "Equinix",
+  "operator_type": "第三方IDC",
+  "scale": "待核实（IBX国际业务交换中心）",
+  "features": [
+   "2011年开业，悉尼第三个Equinix IBX",
+   "运营商中立互联枢纽",
+   "地址47 Bourke Road Alexandria"
+  ],
+  "source": "Exchange杂志2011 http://xueshu.baidu.com/s?wd=paperuri:(1b710pk0ej2902w0ya5r0cp0ts675483)"
+ },
+ {
+  "name": "Macquarie Intellicentre 3 East（悉尼 Macquarie Park）",
+  "country": "澳大利亚",
+  "country_code": "AU",
+  "city": "悉尼",
+  "lon": 151.1135,
+  "lat": -33.7753,
+  "year": 2021,
+  "operator": "Macquarie Data Centres（麦格理数据中心）",
+  "operator_type": "电信运营商",
+  "scale": "16MW（IC3 East）；同园区IC2另有10MW",
+  "features": [
+   "面向政府云与主权云需求",
+   "与Keppel DC REIT签订20年租约",
+   "2021年Q1完工"
+  ],
+  "source": "Keppel DC REIT 2021年Q1报告 https://www.keppel.com/"
+ },
+ {
+  "name": "AirTrunk SYD1（西悉尼）",
+  "country": "澳大利亚",
+  "country_code": "AU",
+  "city": "悉尼",
+  "lon": 151.2093,
+  "lat": -33.8688,
+  "year": 2017,
+  "operator": "AirTrunk",
+  "operator_type": "第三方IDC",
+  "scale": "130MW+",
+  "features": [
+   "澳大利亚最大超大规模数据中心之一",
+   "2017年9月在Huntingwood建立",
+   "客户以云/内容/大型企业为主",
+   "2024年被黑石集团收购"
+  ],
+  "source": "AirTrunk官网 https://airtrunk.com/zh-hans/关于airtrunk/our-story/"
+ },
+ {
+  "name": "AirTrunk MEL1（墨尔本西部）",
+  "country": "澳大利亚",
+  "country_code": "AU",
+  "city": "墨尔本",
+  "lon": 144.9631,
+  "lat": -37.8136,
+  "year": 2018,
+  "operator": "AirTrunk",
+  "operator_type": "第三方IDC",
+  "scale": "185MW+",
+  "features": [
+   "澳大利亚最大超大规模数据中心之一",
+   "2018年开业",
+   "PUE约1.15（温带气候）"
+  ],
+  "source": "AirTrunk官网 https://airtrunk.com/zh-hans/关于airtrunk/our-story/"
+ },
+ {
+  "name": "DCI Data Centers 堪培拉（Hume）",
+  "country": "澳大利亚",
+  "country_code": "AU",
+  "city": "堪培拉",
+  "lon": 149.1745,
+  "lat": -35.3888,
+  "year": null,
+  "operator": "DCI Data Centers",
+  "operator_type": "第三方IDC",
+  "scale": "待核实",
+  "features": [
+   "主攻政府与主权数据中心市场",
+   "堪培拉Hume区",
+   "项目近年持续扩建"
+  ],
+  "source": "DCI Data Centers官网 https://dcidatacenters.com/（建成年份待核实）"
+ },
+ {
+  "name": "AWS 加拿大中部区域（蒙特利尔）",
+  "country": "加拿大",
+  "country_code": "CA",
+  "city": "蒙特利尔",
+  "lon": -73.5673,
+  "lat": 45.5017,
+  "year": 2016,
+  "operator": "Amazon Web Services",
+  "operator_type": "互联网云厂商",
+  "scale": "2个可用区（后扩至3个），区域级规模待核实",
+  "features": [
+   "AWS在加拿大首个区域",
+   "2016年12月正式开服",
+   "临近魁北克廉价清洁水电"
+  ],
+  "source": "AWS News Blog https://aws.amazon.com/blogs/aws/now-open-aws-canada-central-region/"
+ },
+ {
+  "name": "Azure 加拿大中部区域（多伦多）",
+  "country": "加拿大",
+  "country_code": "CA",
+  "city": "多伦多",
+  "lon": -79.3832,
+  "lat": 43.6532,
+  "year": 2016,
+  "operator": "Microsoft Azure",
+  "operator_type": "互联网云厂商",
+  "scale": "区域级（含可用区），规模待核实",
+  "features": [
+   "2016年上线",
+   "与Canada East区域配对",
+   "多伦多为加拿大最大数据中心市场"
+  ],
+  "source": "Microsoft Learn https://learn.microsoft.com/en-us/azure/storage/common/redundancy-regions-zrs"
+ },
+ {
+  "name": "Azure 加拿大东部区域（魁北克城）",
+  "country": "加拿大",
+  "country_code": "CA",
+  "city": "魁北克城",
+  "lon": -71.2089,
+  "lat": 46.8139,
+  "year": 2016,
+  "operator": "Microsoft Azure",
+  "operator_type": "互联网云厂商",
+  "scale": "区域级（单可用区），规模待核实",
+  "features": [
+   "2016年上线",
+   "借助魁北克水电清洁能源",
+   "2023年宣布5亿美元扩建计划"
+  ],
+  "source": "Microsoft新闻 https://news.microsoft.com/en-ca/2023/11/22/"
+ },
+ {
+  "name": "Google Cloud 蒙特利尔（northamerica-northeast1）",
+  "country": "加拿大",
+  "country_code": "CA",
+  "city": "蒙特利尔",
+  "lon": -73.5673,
+  "lat": 45.5017,
+  "year": 2017,
+  "operator": "Google Cloud",
+  "operator_type": "互联网云厂商",
+  "scale": "区域级（3个可用区），规模待核实",
+  "features": [
+   "GCP在加拿大首个区域",
+   "2017年上线",
+   "低二氧化碳排放区域（水电能源）"
+  ],
+  "source": "Google Cloud区域列表 https://www.ecscoupon.com/4175.html"
+ },
+ {
+  "name": "Google Cloud 多伦多（northamerica-northeast2）",
+  "country": "加拿大",
+  "country_code": "CA",
+  "city": "多伦多",
+  "lon": -79.3832,
+  "lat": 43.6532,
+  "year": 2022,
+  "operator": "Google Cloud",
+  "operator_type": "互联网云厂商",
+  "scale": "区域级（3个可用区），规模待核实",
+  "features": [
+   "GCP在加拿大第二个区域",
+   "2022年上线",
+   "面向安大略省企业客户"
+  ],
+  "source": "Google Cloud区域列表 https://www.ecscoupon.com/4175.html"
+ },
+ {
+  "name": "OVHcloud Beauharnois 园区（BHS）",
+  "country": "加拿大",
+  "country_code": "CA",
+  "city": "博阿努瓦",
+  "lon": -73.8725,
+  "lat": 45.3134,
+  "year": 2012,
+  "operator": "OVHcloud",
+  "operator_type": "第三方IDC",
+  "scale": "超大规模园区，多栋建筑（BHS1-4+），数十万台服务器",
+  "features": [
+   "2012年1月开业",
+   "由废弃电解铝厂改造",
+   "100%魁北克水电清洁能源",
+   "低成本水冷方案著称"
+  ],
+  "source": "OVHcloud官方新闻 https://corporate.ovhcloud.com/en/newsroom/news/ovhcloud-10-year-anniversary-canada/"
+ },
+ {
+  "name": "Equinix TR（多伦多）",
+  "country": "加拿大",
+  "country_code": "CA",
+  "city": "多伦多",
+  "lon": -79.3832,
+  "lat": 43.6532,
+  "year": null,
+  "operator": "Equinix",
+  "operator_type": "第三方IDC",
+  "scale": "待核实（TR1-TR4多个IBX设施）",
+  "features": [
+   "多伦多最大互联枢纽之一",
+   "TR1-TR4多个IBX设施",
+   "运营商中立"
+  ],
+  "source": "Equinix官网 https://www.equinix.com/data-centers/americas-colocation/canada-colocation/toronto-data-centers（建成年份待核实）"
+ },
+ {
+  "name": "Cologix MTL3（蒙特利尔）",
+  "country": "加拿大",
+  "country_code": "CA",
+  "city": "蒙特利尔",
+  "lon": -73.5673,
+  "lat": 45.5017,
+  "year": null,
+  "operator": "Cologix",
+  "operator_type": "第三方IDC",
+  "scale": "待核实",
+  "features": [
+   "蒙特利尔市中心运营商中心",
+   "接入QIX/CANIX互联网交换点",
+   "100+网络连接"
+  ],
+  "source": "Cologix官网 https://cologix.com/data-centers/montreal/（建成年份待核实）"
+ },
+ {
+  "name": "Cologix 卡尔加里园区",
+  "country": "加拿大",
+  "country_code": "CA",
+  "city": "卡尔加里",
+  "lon": -114.0719,
+  "lat": 51.0447,
+  "year": null,
+  "operator": "Cologix",
+  "operator_type": "第三方IDC",
+  "scale": "待核实",
+  "features": [
+   "阿尔伯塔省能源枢纽城市",
+   "运营商中立主机托管",
+   "加拿大西部市场布局"
+  ],
+  "source": "Cologix官网 https://cologix.com/data-centers/（建成年份待核实）"
+ },
+ {
+  "name": "Vantage 温哥华园区",
+  "country": "加拿大",
+  "country_code": "CA",
+  "city": "温哥华",
+  "lon": -123.1207,
+  "lat": 49.2827,
+  "year": null,
+  "operator": "Vantage Data Centers",
+  "operator_type": "第三方IDC",
+  "scale": "待核实",
+  "features": [
+   "超大规模批发数据中心园区",
+   "面向云厂商与AI客户",
+   "加拿大西部门户"
+  ],
+  "source": "Vantage官网 https://vantage-dc.com/data-center-locations/（建成年份待核实）"
+ },
+ {
+  "name": "QScale Q01（魁北克城地区）",
+  "country": "加拿大",
+  "country_code": "CA",
+  "city": "魁北克城",
+  "lon": -71.2089,
+  "lat": 46.8139,
+  "year": null,
+  "operator": "QScale",
+  "operator_type": "AI算力公司",
+  "scale": "待核实（高密度AI数据中心）",
+  "features": [
+   "专为AI/液冷高密度设计",
+   "100%魁北克水电清洁能源",
+   "获Aligned战略投资扩建"
+  ],
+  "source": "QScale官网 https://www.qscale.com/（建成年份待核实）"
+ },
+ {
+  "name": "Digital Realty 多伦多（DRT）",
+  "country": "加拿大",
+  "country_code": "CA",
+  "city": "多伦多",
+  "lon": -79.3832,
+  "lat": 43.6532,
+  "year": null,
+  "operator": "Digital Realty",
+  "operator_type": "第三方IDC",
+  "scale": "待核实",
+  "features": [
+   "PlatformDIGITAL平台互联",
+   "运营商中立主机托管",
+   "多伦多市场核心布局"
+  ],
+  "source": "Digital Realty官网 https://www.digitalrealty.com/data-centers/（建成年份待核实）"
+ },
+ {
+  "name": "AWS 东京区域（ap-northeast-1）",
+  "country": "日本",
+  "country_code": "JP",
+  "city": "东京",
+  "lon": 139.6503,
+  "lat": 35.6762,
+  "year": 2011,
+  "operator": "Amazon Web Services",
+  "operator_type": "互联网云厂商",
+  "scale": "4个可用区（多园区），AWS亚太旗舰区域",
+  "features": [
+   "2011年3月上线，AWS在日首个区域",
+   "可用区分布于松户/四街道/三乡/新富等地",
+   "AWS在日投资约2.1万亿日元"
+  ],
+  "source": "AWS区域索引 https://aidatacenterindex.com/datacenters/aws-tokyo-ap-northeast-1-japan.html"
+ },
+ {
+  "name": "AWS 大阪区域（ap-northeast-3）",
+  "country": "日本",
+  "country_code": "JP",
+  "city": "大阪",
+  "lon": 135.5023,
+  "lat": 34.6937,
+  "year": 2021,
+  "operator": "Amazon Web Services",
+  "operator_type": "互联网云厂商",
+  "scale": "3个可用区，规模待核实",
+  "features": [
+   "2021年正式全面上线",
+   "最初为单AZ（ap-northeast-3）",
+   "服务关西地区客户"
+  ],
+  "source": "AWS官方区域列表 https://aws.amazon.com/about-aws/global-infrastructure/regions_az/"
+ },
+ {
+  "name": "Azure 日本东部区域（东京）",
+  "country": "日本",
+  "country_code": "JP",
+  "city": "东京",
+  "lon": 139.6503,
+  "lat": 35.6762,
+  "year": 2014,
+  "operator": "Microsoft Azure",
+  "operator_type": "互联网云厂商",
+  "scale": "区域级（含可用区），规模待核实",
+  "features": [
+   "2014年上线，Azure在日首个区域",
+   "与Japan West（大阪）配对",
+   "东京为日本云市场核心"
+  ],
+  "source": "Microsoft Learn区域列表 https://docs.microsoft.com/en-us/azure/availability-zones/az-region"
+ },
+ {
+  "name": "Google Cloud 东京（asia-northeast1）",
+  "country": "日本",
+  "country_code": "JP",
+  "city": "东京",
+  "lon": 139.6503,
+  "lat": 35.6762,
+  "year": 2016,
+  "operator": "Google Cloud",
+  "operator_type": "互联网云厂商",
+  "scale": "区域级（3个可用区），规模待核实",
+  "features": [
+   "GCP在日首个区域",
+   "2016年上线",
+   "东京金融/游戏客户众多"
+  ],
+  "source": "Google Cloud区域列表 https://www.ecscoupon.com/4175.html"
+ },
+ {
+  "name": "Google Cloud 大阪（asia-northeast2）",
+  "country": "日本",
+  "country_code": "JP",
+  "city": "大阪",
+  "lon": 135.5023,
+  "lat": 34.6937,
+  "year": 2018,
+  "operator": "Google Cloud",
+  "operator_type": "互联网云厂商",
+  "scale": "区域级（3个可用区），规模待核实",
+  "features": [
+   "2018年上线",
+   "服务关西地区",
+   "与东京区域互为冗余"
+  ],
+  "source": "Google Cloud区域列表 https://www.ecscoupon.com/4175.html"
+ },
+ {
+  "name": "Equinix TY2（东京品川）",
+  "country": "日本",
+  "country_code": "JP",
+  "city": "东京",
+  "lon": 139.741,
+  "lat": 35.6174,
+  "year": null,
+  "operator": "Equinix",
+  "operator_type": "第三方IDC",
+  "scale": "品川园区多栋IBX（TY1-TY11+），TY1约5.4MW参考值",
+  "features": [
+   "品川互联枢纽，东京金融客户核心",
+   "2022年11个IBX设施",
+   "直接接入主要互联网交换点"
+  ],
+  "source": "Equinix官网 https://www.equinix.com/（建成年份待核实）"
+ },
+ {
+  "name": "NTT 东京数据中心（Nerima/Narita园区）",
+  "country": "日本",
+  "country_code": "JP",
+  "city": "东京",
+  "lon": 139.6503,
+  "lat": 35.6762,
+  "year": null,
+  "operator": "NTT Communications / NTT Global Data Centers",
+  "operator_type": "电信运营商",
+  "scale": "待核实（东京多个园区）",
+  "features": [
+   "NTT全球最大数据中心平台之一",
+   "电信级可靠性",
+   "日本最大网络与托管提供商"
+  ],
+  "source": "NTT官网 https://www.ntt.com.cn/en/（建成年份待核实）"
+ },
+ {
+  "name": "软银（SoftBank）东京数据中心",
+  "country": "日本",
+  "country_code": "JP",
+  "city": "东京",
+  "lon": 139.6503,
+  "lat": 35.6762,
+  "year": null,
+  "operator": "SoftBank Corp.",
+  "operator_type": "电信运营商",
+  "scale": "待核实",
+  "features": [
+   "日本最大电信运营商之一",
+   "近年大力投入AI算力数据中心",
+   "东京为日本算力核心城市"
+  ],
+  "source": "软银官网/NVIDIA博客 https://blogs.nvidia.com/blog/ai-day-tokyo/（建成年份待核实）"
+ },
+ {
+  "name": "AWS 首尔区域（ap-northeast-2）",
+  "country": "韩国",
+  "country_code": "KR",
+  "city": "首尔",
+  "lon": 126.978,
+  "lat": 37.5665,
+  "year": 2016,
+  "operator": "Amazon Web Services",
+  "operator_type": "互联网云厂商",
+  "scale": "4个可用区，规模待核实",
+  "features": [
+   "2016年1月上线，AWS在韩首个区域",
+   "4个可用区",
+   "韩国云市场头部玩家"
+  ],
+  "source": "AWS官方区域列表 https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html"
+ },
+ {
+  "name": "Azure 韩国中部区域（首尔）",
+  "country": "韩国",
+  "country_code": "KR",
+  "city": "首尔",
+  "lon": 126.978,
+  "lat": 37.5665,
+  "year": 2020,
+  "operator": "Microsoft Azure",
+  "operator_type": "互联网云厂商",
+  "scale": "区域级（含可用区），规模待核实",
+  "features": [
+   "2020年2月上线",
+   "与Korea South（釜山）配对",
+   "面向韩国企业与政府"
+  ],
+  "source": "Microsoft Learn区域列表 https://docs.microsoft.com/en-us/azure/availability-zones/az-region"
+ },
+ {
+  "name": "Google Cloud 首尔（asia-northeast3）",
+  "country": "韩国",
+  "country_code": "KR",
+  "city": "首尔",
+  "lon": 126.978,
+  "lat": 37.5665,
+  "year": 2019,
+  "operator": "Google Cloud",
+  "operator_type": "互联网云厂商",
+  "scale": "区域级（3个可用区），规模待核实",
+  "features": [
+   "2019年上线",
+   "GCP在韩首个区域",
+   "服务韩国游戏与AI客户"
+  ],
+  "source": "Google Cloud区域列表 https://www.ecscoupon.com/4175.html"
+ },
+ {
+  "name": "Naver Cloud 春川数据中心（GAK）",
+  "country": "韩国",
+  "country_code": "KR",
+  "city": "春川",
+  "lon": 127.73,
+  "lat": 37.8813,
+  "year": 2019,
+  "operator": "Naver Cloud",
+  "operator_type": "本地企业",
+  "scale": "超大规模园区（6栋以上建筑），规模待核实",
+  "features": [
+   "Naver首个自有数据中心",
+   "2019年竣工",
+   "韩国本土云与AI基础设施"
+  ],
+  "source": "NAVER TCFD报告 https://navercorp.com/api/article/download/561b3286-123f-4937-90f0-96d9bcfe6323"
+ },
+ {
+  "name": "Naver Cloud 世宗数据中心（GAK Sejong）",
+  "country": "韩国",
+  "country_code": "KR",
+  "city": "世宗",
+  "lon": 127.289,
+  "lat": 36.4801,
+  "year": 2023,
+  "operator": "Naver Cloud",
+  "operator_type": "本地企业",
+  "scale": "超大规模（约春川6倍，可容纳10万台以上服务器）；首期55MW起步向GW级扩展",
+  "features": [
+   "2023年11月启用",
+   "Naver第二个数据中心园区",
+   "投资约5亿美元，整合AI/云/机器人能力",
+   "与英伟达合作建设GW级AI工厂"
+  ],
+  "source": "baijiahao.baidu.com https://baijiahao.baidu.com/s?id=1782053889249301336"
+ },
+ {
+  "name": "AWS 新加坡区域（ap-southeast-1）",
+  "country": "新加坡",
+  "country_code": "SG",
+  "city": "新加坡",
+  "lon": 103.8198,
+  "lat": 1.3521,
+  "year": 2010,
+  "operator": "Amazon Web Services",
+  "operator_type": "互联网云厂商",
+  "scale": "区域级（3个可用区），AWS东南亚核心枢纽",
+  "features": [
+   "2010年上线，AWS亚洲首个区域之一",
+   "东南亚云服务核心枢纽",
+   "数据中心建设受新加坡新规约束"
+  ],
+  "source": "AWS官方区域列表 https://aws.amazon.com/about-aws/global-infrastructure/regions_az/"
+ },
+ {
+  "name": "Azure 东南亚区域（新加坡）",
+  "country": "新加坡",
+  "country_code": "SG",
+  "city": "新加坡",
+  "lon": 103.8198,
+  "lat": 1.3521,
+  "year": 2010,
+  "operator": "Microsoft Azure",
+  "operator_type": "互联网云厂商",
+  "scale": "区域级（含可用区），规模待核实",
+  "features": [
+   "2010年上线，微软最早海外区域之一",
+   "东南亚核心枢纽",
+   "近年AI基础设施持续扩容"
+  ],
+  "source": "Microsoft Learn区域列表 https://learn.microsoft.com/zh-cn/azure/reliability/regions-list"
+ },
+ {
+  "name": "Google Cloud 新加坡（asia-southeast1）",
+  "country": "新加坡",
+  "country_code": "SG",
+  "city": "新加坡",
+  "lon": 103.8198,
+  "lat": 1.3521,
+  "year": 2017,
+  "operator": "Google Cloud",
+  "operator_type": "互联网云厂商",
+  "scale": "区域级（3个可用区），规模待核实",
+  "features": [
+   "2017年上线",
+   "东南亚区域枢纽",
+   "服务新加坡及周边国家"
+  ],
+  "source": "Google Cloud区域列表 https://www.ecscoupon.com/4175.html"
+ },
+ {
+  "name": "Equinix SG1（新加坡 Ayer Rajah）",
+  "country": "新加坡",
+  "country_code": "SG",
+  "city": "新加坡",
+  "lon": 103.8198,
+  "lat": 1.3521,
+  "year": null,
+  "operator": "Equinix",
+  "operator_type": "第三方IDC",
+  "scale": "待核实（SG1-SG6多个IBX设施）",
+  "features": [
+   "新加坡最大互联枢纽之一",
+   "SG1-SG6多栋设施",
+   "2024年新增SG6支持AI高性能计算",
+   "受2022年新加坡绿色数据中心新规（PUE<1.3）约束"
+  ],
+  "source": "Equinix官网 https://www.equinix.com/（建成年份待核实）"
+ },
+ {
+  "name": "Digital Realty 新加坡（SIN）",
+  "country": "新加坡",
+  "country_code": "SG",
+  "city": "新加坡",
+  "lon": 103.8198,
+  "lat": 1.3521,
+  "year": null,
+  "operator": "Digital Realty",
+  "operator_type": "第三方IDC",
+  "scale": "待核实（SIN11/SIN12等，SIN12约33,910m²）",
+  "features": [
+   "新加坡重要主机托管平台",
+   "2026年宣布70亿新元扩建计划",
+   "面向AI推理部署"
+  ],
+  "source": "Digital Realty官网 https://www.digitalrealty.co.uk/data-centers/asia-pacific/singapore/sin12（建成年份待核实）"
+ },
+ {
+  "name": "AWS 雅加达区域（ap-southeast-3）",
+  "country": "印度尼西亚",
+  "country_code": "ID",
+  "city": "雅加达",
+  "lon": 106.8456,
+  "lat": -6.2088,
+  "year": 2021,
+  "operator": "Amazon Web Services",
+  "operator_type": "互联网云厂商",
+  "scale": "3个可用区，规模待核实",
+  "features": [
+   "2021年12月正式开服",
+   "AWS在印尼首个区域",
+   "印尼为东南亚最大经济体"
+  ],
+  "source": "AWS官方 https://aws.amazon.com/cn/local/jakarta/"
+ },
+ {
+  "name": "AWS 马来西亚区域（ap-southeast-5）",
+  "country": "马来西亚",
+  "country_code": "MY",
+  "city": "吉隆坡",
+  "lon": 101.6869,
+  "lat": 3.139,
+  "year": 2024,
+  "operator": "Amazon Web Services",
+  "operator_type": "互联网云厂商",
+  "scale": "3个可用区，规模待核实",
+  "features": [
+   "2024年8月正式开服",
+   "AWS在马来西亚首个区域",
+   "投资规模庞大（计划超60亿美元）"
+  ],
+  "source": "AWS官方/MIDA https://www.mida.gov.my/mida-news/aws-is-building-local-and-going-global/"
+ },
+ {
+  "name": "AWS 泰国区域（ap-southeast-7，曼谷）",
+  "country": "泰国",
+  "country_code": "TH",
+  "city": "曼谷",
+  "lon": 100.5018,
+  "lat": 13.7563,
+  "year": 2025,
+  "operator": "Amazon Web Services",
+  "operator_type": "互联网云厂商",
+  "scale": "3个可用区，规模待核实",
+  "features": [
+   "2025年1月正式开服",
+   "AWS在泰国首个区域",
+   "助力泰国4.0数字化战略"
+  ],
+  "source": "AWS News Blog https://aws.amazon.com/blogs/aws/announcing-the-new-aws-asia-pacific-thailand-region/"
+ },
+ {
+  "name": "AirTrunk JHB1（马来西亚柔佛）",
+  "country": "马来西亚",
+  "country_code": "MY",
+  "city": "新山（柔佛）",
+  "lon": 103.7414,
+  "lat": 1.4927,
+  "year": 2024,
+  "operator": "AirTrunk",
+  "operator_type": "第三方IDC",
+  "scale": "150MW",
+  "features": [
+   "2024年8月开业",
+   "AirTrunk马来西亚首个数据中心",
+   "主要服务超大规模云与AI客户（含字节跳动）",
+   "柔佛为新加坡近邻新兴数据中心走廊"
+  ],
+  "source": "MIDA官网 https://www.mida.gov.my/mida-news/sydney-based-airtrunk-opens-data-centre-in-johor/"
+ },
+ {
+  "name": "Equinix JK1（雅加达）",
+  "country": "印度尼西亚",
+  "country_code": "ID",
+  "city": "雅加达",
+  "lon": 106.8456,
+  "lat": -6.2088,
+  "year": 2025,
+  "operator": "Equinix",
+  "operator_type": "第三方IDC",
+  "scale": "5,300m²机房空间",
+  "features": [
+   "2025年5月落成",
+   "与印尼Astra合资",
+   "Equinix在印尼首个AI-ready数据中心"
+  ],
+  "source": "The Asset https://www.theasset.com/article/54024/equinix-unveils-first-ai-ready-data-centre-in-indonesia"
+ },
+ {
+  "name": "百度云计算(阳泉)中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "山西阳泉",
+  "lon": 113.58,
+  "lat": 37.86,
+  "year": 2014,
+  "operator": "百度智能云",
+  "operator_type": "互联网云厂商",
+  "scale": "服务器装机能力超28万台，算力近4000P",
+  "features": [
+   "通用云+AI",
+   "亚洲单体规模最大之一"
+  ],
+  "source": "百度智能云官网/央广网2024-12报道"
+ },
+ {
+  "name": "国家超级计算天津中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "天津滨海新区",
+  "lon": 117.2,
+  "lat": 39.13,
+  "year": 2011,
+  "operator": "国家超算天津中心(科技部批复)",
+  "operator_type": "国家科研机构",
+  "scale": "天河一号4.7PF；新一代E级百亿亿次",
+  "features": [
+   "超算",
+   "全国首家国家超算中心",
+   "天河智能计算AI平台"
+  ],
+  "source": "国家超算天津中心官网/科技部"
+ },
+ {
+  "name": "国家超级计算深圳中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "广东深圳",
+  "lon": 114.06,
+  "lat": 22.54,
+  "year": 2011,
+  "operator": "国家超算深圳中心(科技部批复)",
+  "operator_type": "国家科研机构",
+  "scale": "星云1.27PF；灵晟2.198EFlops",
+  "features": [
+   "超算",
+   "二期在建",
+   "国产E级系统灵晟"
+  ],
+  "source": "国家超算深圳中心官网"
+ },
+ {
+  "name": "国家超级计算济南中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "山东济南",
+  "lon": 117.12,
+  "lat": 36.65,
+  "year": 2011,
+  "operator": "国家超算济南中心(科技部批复)",
+  "operator_type": "国家科研机构",
+  "scale": "山河平台HPC 60PF+AI 1000Pops",
+  "features": [
+   "超算+AI",
+   "首台完全国产CPU千万亿次超算"
+  ],
+  "source": "山东省机关事务局/国家超算济南中心"
+ },
+ {
+  "name": "国家超级计算广州中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "广东广州",
+  "lon": 113.26,
+  "lat": 23.13,
+  "year": 2013,
+  "operator": "国家超算广州中心(科技部批复)",
+  "operator_type": "国家科研机构",
+  "scale": "天河二号峰值54.9PF",
+  "features": [
+   "超算",
+   "六次蝉联TOP500榜首"
+  ],
+  "source": "广州市科技局/国家超算广州中心官网"
+ },
+ {
+  "name": "国家超级计算长沙中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "湖南长沙",
+  "lon": 112.94,
+  "lat": 28.23,
+  "year": 2014,
+  "operator": "国家超算长沙中心(科技部批复)",
+  "operator_type": "国家科研机构",
+  "scale": "天河新一代200PF+天马AI集群1000P",
+  "features": [
+   "超算+AI",
+   "天河·天马AI集群"
+  ],
+  "source": "国家超算长沙中心官网/湖南省科技厅"
+ },
+ {
+  "name": "国家超级计算无锡中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "江苏无锡",
+  "lon": 120.3,
+  "lat": 31.49,
+  "year": 2016,
+  "operator": "国家超算无锡中心(科技部批复)",
+  "operator_type": "国家科研机构",
+  "scale": "神威·太湖之光峰值125.436PF",
+  "features": [
+   "超算",
+   "全球首台破十亿亿次超算",
+   "2026启动超算+AI升级"
+  ],
+  "source": "国家超算无锡中心官网/中央网信办"
+ },
+ {
+  "name": "国家超级计算昆山中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "江苏昆山",
+  "lon": 120.98,
+  "lat": 31.39,
+  "year": 2019,
+  "operator": "国家超算昆山中心(科技部批复)",
+  "operator_type": "国家科研机构",
+  "scale": "昆仑400PFlops(CPU+DCU)",
+  "features": [
+   "超算",
+   "全国首个县级市超算中心"
+  ],
+  "source": "新华日报2020-12/昆山市政府网"
+ },
+ {
+  "name": "国家超级计算郑州中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "河南郑州",
+  "lon": 113.62,
+  "lat": 34.75,
+  "year": 2020,
+  "operator": "国家超算郑州中心(科技部批复)",
+  "operator_type": "国家科研机构",
+  "scale": "嵩山100PFlops",
+  "features": [
+   "超算+AI",
+   "科技部验收(2020-11)"
+  ],
+  "source": "科技部/河南省政府网"
+ },
+ {
+  "name": "国家超级计算成都中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "四川成都",
+  "lon": 104.07,
+  "lat": 30.57,
+  "year": 2020,
+  "operator": "国家超算成都中心(科技部批复)",
+  "operator_type": "国家科研机构",
+  "scale": "硅立方一期峰值170PF",
+  "features": [
+   "超算+AI",
+   "西部首个国家超算中心"
+  ],
+  "source": "人民网四川/新华网四川"
+ },
+ {
+  "name": "国家超级计算太原中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "山西太原",
+  "lon": 112.55,
+  "lat": 37.87,
+  "year": 2021,
+  "operator": "国家超算太原中心(科技部批复)",
+  "operator_type": "国家科研机构",
+  "scale": "太行一号双精度300PF+AI 800PF",
+  "features": [
+   "超算+AI",
+   "浸没式液冷"
+  ],
+  "source": "山西省能源局/新华网"
+ },
+ {
+  "name": "国家超级计算乌镇中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "浙江桐乡乌镇",
+  "lon": 120.49,
+  "lat": 30.75,
+  "year": 2021,
+  "operator": "国家超算乌镇中心(科技部批复)",
+  "operator_type": "国家科研机构",
+  "scale": "乌镇之光约180PFlops",
+  "features": [
+   "超算+智算双中心",
+   "全国第14家"
+  ],
+  "source": "浙江省数字经济发展中心/桐乡市政府"
+ },
+ {
+  "name": "国家超级计算西安中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "陕西西安",
+  "lon": 108.95,
+  "lat": 34.27,
+  "year": 2023,
+  "operator": "国家超算西安中心(科技部批复)",
+  "operator_type": "国家科研机构",
+  "scale": "总峰值181.9PFlops",
+  "features": [
+   "超算+AI",
+   "西北唯一",
+   "二期在建"
+  ],
+  "source": "科技部/媒体盘点(2025)"
+ },
+ {
+  "name": "文昌航天超算中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "海南文昌",
+  "lon": 110.75,
+  "lat": 19.61,
+  "year": 2023,
+  "operator": "文昌航天超算中心(民营)",
+  "operator_type": "民营企业",
+  "scale": "峰值820PFlops",
+  "features": [
+   "超算(商用)",
+   "全国首个航天领域超算中心",
+   "非科技部批复序列"
+  ],
+  "source": "国家航天局/文昌市政府"
+ },
+ {
+  "name": "中新(重庆)国际超算中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "重庆",
+  "lon": 106.55,
+  "lat": 29.56,
+  "year": 2022,
+  "operator": "中新合资商业超算",
+  "operator_type": "合资企业",
+  "scale": "一期8.7PF/二期38PF",
+  "features": [
+   "超算(商业)",
+   "未完全投运",
+   "非科技部批复序列"
+  ],
+  "source": "界面新闻2020/媒体跟踪报道"
+ },
+ {
+  "name": "中国电信云计算贵州信息园",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "贵州贵安新区",
+  "lon": 106.5,
+  "lat": 26.4,
+  "year": 2015,
+  "operator": "中国电信(天翼云)",
+  "operator_type": "国有运营商",
+  "scale": "规划5万机架/80万台服务器",
+  "features": [
+   "通算+智算",
+   "贵安集群早期核心"
+  ],
+  "source": "贵安新区官网/贵阳市政府"
+ },
+ {
+  "name": "华为云乌兰察布数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "内蒙古乌兰察布",
+  "lon": 113.13,
+  "lat": 40.99,
+  "year": 2016,
+  "operator": "华为云",
+  "operator_type": "互联网云厂商",
+  "scale": "四期建成，服务器超50万台",
+  "features": [
+   "通用云+AI",
+   "2021年后部署昇腾AI云"
+  ],
+  "source": "华为云社区/光明网2025-08"
+ },
+ {
+  "name": "阿里云张北数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "河北张家口张北",
+  "lon": 114.7,
+  "lat": 41.16,
+  "year": 2016,
+  "operator": "阿里云",
+  "operator_type": "互联网云厂商",
+  "scale": "30万台服务器，总投资200亿元",
+  "features": [
+   "通用云+智算",
+   "阿里云华北核心节点"
+  ],
+  "source": "河北新闻网/每日经济新闻2026-07"
+ },
+ {
+  "name": "中国移动(呼和浩特)数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "内蒙古呼和浩特",
+  "lon": 111.75,
+  "lat": 40.84,
+  "year": 2016,
+  "operator": "中国移动(移动云)",
+  "operator_type": "国有运营商",
+  "scale": "总投资120亿元；智算中心6.7EFLOPS",
+  "features": [
+   "通算+智算",
+   "2024年建成全球最大单体液冷智算中心"
+  ],
+  "source": "和林格尔县政府/内蒙古网信办2026-06"
+ },
+ {
+  "name": "美利云中卫数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "宁夏中卫",
+  "lon": 105.19,
+  "lat": 37.5,
+  "year": 2016,
+  "operator": "中冶美利云",
+  "operator_type": "上市公司/IDC",
+  "scale": "2万余高密机柜，30-40万台服务器",
+  "features": [
+   "存储/绿色",
+   "亚洲最大规模自然冷却数据中心"
+  ],
+  "source": "国际在线/宁夏媒体报道"
+ },
+ {
+  "name": "中国移动(宁夏中卫)数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "宁夏中卫",
+  "lon": 105.19,
+  "lat": 37.5,
+  "year": 2016,
+  "operator": "中国移动",
+  "operator_type": "国有运营商",
+  "scale": "规划总投资40亿元，占地200亩",
+  "features": [
+   "通算+智算",
+   "二期2100机架PUE<1.2"
+  ],
+  "source": "搜狐2024-09/新华社2026-03"
+ },
+ {
+  "name": "亚马逊云科技中国(宁夏)区域",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "宁夏中卫",
+  "lon": 105.19,
+  "lat": 37.5,
+  "year": 2017,
+  "operator": "宁夏西云数据(运营)",
+  "operator_type": "外资云/AWS",
+  "scale": "AWS中国区域",
+  "features": [
+   "云/通用算力",
+   "国内最早落地的AWS区域"
+  ],
+  "source": "AWS官网/国际在线"
+ },
+ {
+  "name": "中国联通贵安云数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "贵州贵安新区",
+  "lon": 106.5,
+  "lat": 26.4,
+  "year": 2017,
+  "operator": "中国联通(联通云)",
+  "operator_type": "国有运营商",
+  "scale": "占地610亩，规划3.2万机架",
+  "features": [
+   "通算+灾备",
+   "联通南方最大"
+  ],
+  "source": "通信世界2021-05"
+ },
+ {
+  "name": "秦淮数据环首都·官厅湖基地",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "河北张家口怀来",
+  "lon": 115.52,
+  "lat": 40.4,
+  "year": 2017,
+  "operator": "秦淮数据",
+  "operator_type": "第三方IDC",
+  "scale": "23万台服务器，占地200亩",
+  "features": [
+   "通算+智算",
+   "国内最大单体园区之一"
+  ],
+  "source": "张家口新闻网/河北共产党员网2026-03"
+ },
+ {
+  "name": "腾讯贵安七星数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "贵州贵安新区",
+  "lon": 106.5,
+  "lat": 26.4,
+  "year": 2018,
+  "operator": "腾讯",
+  "operator_type": "互联网云厂商",
+  "scale": "规划30万台服务器，投资100亿元",
+  "features": [
+   "存储/灾备",
+   "国内首座洞库式特高等级数据中心"
+  ],
+  "source": "央广网2018-05/多彩贵州网"
+ },
+ {
+  "name": "腾讯西部云计算数据中心(重庆)",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "重庆两江新区",
+  "lon": 106.55,
+  "lat": 29.56,
+  "year": 2018,
+  "operator": "腾讯",
+  "operator_type": "互联网云厂商",
+  "scale": "二期建成20万余台服务器能力",
+  "features": [
+   "通用云",
+   "中国西部最大单体数据中心"
+  ],
+  "source": "重庆市人民政府网/重庆日报"
+ },
+ {
+  "name": "秦淮数据环首都·太行山基地",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "山西大同灵丘",
+  "lon": 114.23,
+  "lat": 39.44,
+  "year": 2018,
+  "operator": "秦淮数据",
+  "operator_type": "第三方IDC",
+  "scale": "总投资350亿元，前8期容量超300MW",
+  "features": [
+   "通算+智算",
+   "亚洲最大单体园区数据中心"
+  ],
+  "source": "中国税务报2025-02/山西科协"
+ },
+ {
+  "name": "阿里云河源数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "广东河源",
+  "lon": 114.7,
+  "lat": 23.74,
+  "year": 2020,
+  "operator": "阿里云",
+  "operator_type": "互联网云厂商",
+  "scale": "可容纳超30万台服务器，投资150亿元",
+  "features": [
+   "通用云",
+   "华南最大"
+  ],
+  "source": "InfoQ 2020-02/百度百科"
+ },
+ {
+  "name": "腾讯清远云计算数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "广东清远",
+  "lon": 113.06,
+  "lat": 23.68,
+  "year": 2020,
+  "operator": "腾讯",
+  "operator_type": "互联网云厂商",
+  "scale": "规划超100万台服务器，投资不低于300亿元",
+  "features": [
+   "通用云"
+  ],
+  "source": "澎湃新闻2020-07/南方+"
+ },
+ {
+  "name": "阿里云乌兰察布数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "内蒙古乌兰察布",
+  "lon": 113.13,
+  "lat": 40.99,
+  "year": 2020,
+  "operator": "阿里云",
+  "operator_type": "互联网云厂商",
+  "scale": "投资约100亿元",
+  "features": [
+   "通用云+AI",
+   "与蔚来合建扶摇智算中心600P"
+  ],
+  "source": "财联社2022-02"
+ },
+ {
+  "name": "百度云计算(徐水大王店)中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "河北保定徐水",
+  "lon": 115.65,
+  "lat": 38.98,
+  "year": 2020,
+  "operator": "百度智能云",
+  "operator_type": "互联网云厂商",
+  "scale": "四期总投资约20亿元",
+  "features": [
+   "通用云+AI"
+  ],
+  "source": "齐鲁网2020-11/新华社2020-12"
+ },
+ {
+  "name": "腾讯云仪征数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "江苏扬州仪征",
+  "lon": 119.18,
+  "lat": 32.27,
+  "year": 2020,
+  "operator": "腾讯",
+  "operator_type": "互联网云厂商",
+  "scale": "规划超30万台服务器，占地约350亩",
+  "features": [
+   "通用云+智算",
+   "腾讯华东最大自建数据中心"
+  ],
+  "source": "腾讯云开发者社区2020-12/澎湃新闻"
+ },
+ {
+  "name": "万国数据廊坊算力中心集群",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "河北廊坊",
+  "lon": 116.7,
+  "lat": 39.52,
+  "year": 2021,
+  "operator": "万国数据",
+  "operator_type": "第三方IDC(上市)",
+  "scale": "IT容量800+MW，11座数据中心",
+  "features": [
+   "通算+智算"
+  ],
+  "source": "万国数据官网2024-06"
+ },
+ {
+  "name": "华为云贵安数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "贵州贵安新区",
+  "lon": 106.5,
+  "lat": 26.4,
+  "year": 2021,
+  "operator": "华为云",
+  "operator_type": "互联网云厂商",
+  "scale": "规划100万台服务器，PUE 1.12",
+  "features": [
+   "云+智算",
+   "全国最大AI算力集群之一"
+  ],
+  "source": "华为云官网/贵安新区官网"
+ },
+ {
+  "name": "iCloud(贵安)数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "贵州贵安新区",
+  "lon": 106.5,
+  "lat": 26.4,
+  "year": 2021,
+  "operator": "云上贵州(苹果合作)",
+  "operator_type": "地方国资/外资合作",
+  "scale": "iCloud中国区存储",
+  "features": [
+   "云存储",
+   "国内首个100%绿电数据中心"
+  ],
+  "source": "贵州省大数据局2021-05"
+ },
+ {
+  "name": "腾讯怀来东园云数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "河北张家口怀来",
+  "lon": 115.52,
+  "lat": 40.4,
+  "year": 2022,
+  "operator": "腾讯",
+  "operator_type": "互联网云厂商",
+  "scale": "约100万台服务器上架",
+  "features": [
+   "通用云/存储",
+   "100%绿电",
+   "入选国家绿色数据中心"
+  ],
+  "source": "张家口市/腾讯公开信息"
+ },
+ {
+  "name": "中国电信宁夏中卫数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "宁夏中卫",
+  "lon": 105.19,
+  "lat": 37.5,
+  "year": 2023,
+  "operator": "中国电信",
+  "operator_type": "国有运营商",
+  "scale": "总投资20亿元，规划2.5万标准机架",
+  "features": [
+   "通算+智算",
+   "3万卡多元异构智算集群"
+  ],
+  "source": "中卫市政府2023-03/华兴时报2025-03"
+ },
+ {
+  "name": "京东华北智能算力数据中心基地",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "山西大同灵丘",
+  "lon": 114.23,
+  "lat": 39.44,
+  "year": 2024,
+  "operator": "京东云",
+  "operator_type": "互联网云厂商",
+  "scale": "总投资25亿元，1.3万个8.8kW机柜",
+  "features": [
+   "AI智算"
+  ],
+  "source": "凤凰网2025-03/搜狐2025-08"
+ },
+ {
+  "name": "火山云太行算力中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "山西大同广灵",
+  "lon": 114.28,
+  "lat": 39.76,
+  "year": 2025,
+  "operator": "字节跳动(火山引擎)",
+  "operator_type": "互联网云厂商",
+  "scale": "总投资约120亿元，可容12万台AI服务器",
+  "features": [
+   "AI智算"
+  ],
+  "source": "广灵县政府2025-03/中国税务报2025-02"
+ },
+ {
+  "name": "成都智算中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "四川成都",
+  "lon": 104.07,
+  "lat": 30.57,
+  "year": 2022,
+  "operator": "智算云腾/华为等共建",
+  "operator_type": "政企共建",
+  "scale": "投资109亿元，首期300P AI算力",
+  "features": [
+   "AI智算",
+   "昇腾生态",
+   "西南最大AI算力中心"
+  ],
+  "source": "成都智算中心官网/人民网四川"
+ },
+ {
+  "name": "长三角(芜湖)智算中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "安徽芜湖",
+  "lon": 118.43,
+  "lat": 31.35,
+  "year": 2023,
+  "operator": "芜湖市政府+中国电信",
+  "operator_type": "政企共建",
+  "scale": "首期规划3000P智算",
+  "features": [
+   "AI智算",
+   "投运时长三角等级最高、规模最大"
+  ],
+  "source": "安徽省数据资源局/芜湖市政府"
+ },
+ {
+  "name": "中电鹰硕华南数谷智算中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "广东韶关",
+  "lon": 113.6,
+  "lat": 24.81,
+  "year": 2024,
+  "operator": "中国电子+鹰硕集团",
+  "operator_type": "央企合作",
+  "scale": "总投资23.6亿元，规划16000P AI算力",
+  "features": [
+   "AI智算",
+   "信创PKS体系首个示范"
+  ],
+  "source": "韶关市政府"
+ },
+ {
+  "name": "中国电信粤港澳大湾区一体化数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "广东韶关",
+  "lon": 113.6,
+  "lat": 24.81,
+  "year": 2024,
+  "operator": "中国电信",
+  "operator_type": "国有运营商",
+  "scale": "一期投资32亿元，规划5.04万标准机架",
+  "features": [
+   "AI智算",
+   "大湾区首个大规模全液冷智算中心"
+  ],
+  "source": "广东省政府网/国资委"
+ },
+ {
+  "name": "华为云华东(芜湖)数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "安徽芜湖",
+  "lon": 118.43,
+  "lat": 31.35,
+  "year": 2024,
+  "operator": "华为云",
+  "operator_type": "互联网云厂商",
+  "scale": "规划占地约6000亩、300万台服务器",
+  "features": [
+   "AI智算",
+   "芜湖集群首个投运智算中心"
+  ],
+  "source": "华为云官网2024-06/芜湖市政府"
+ },
+ {
+  "name": "庆阳数据中心集群",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "甘肃庆阳",
+  "lon": 107.64,
+  "lat": 35.71,
+  "year": 2024,
+  "operator": "中国移动/电信/能建等",
+  "operator_type": "政企共建/运营商",
+  "scale": "机架超10万架，总算力16.8万P",
+  "features": [
+   "AI智算",
+   "智算占比超99%",
+   "万卡集群"
+  ],
+  "source": "央视网2024-06/庆阳市政府2026-06"
+ },
+ {
+  "name": "中国移动智算中心(成都)",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "四川成都",
+  "lon": 104.07,
+  "lat": 30.57,
+  "year": 2024,
+  "operator": "中国移动",
+  "operator_type": "国有运营商",
+  "scale": "6492标准机架，智算1675PF",
+  "features": [
+   "AI智算",
+   "四川算力规模最大智算中心"
+  ],
+  "source": "中国工信新闻网2024-10"
+ },
+ {
+  "name": "中国电信长三角国家枢纽嘉兴算力中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "浙江嘉善",
+  "lon": 120.93,
+  "lat": 30.83,
+  "year": 2024,
+  "operator": "中国电信",
+  "operator_type": "国有运营商",
+  "scale": "总投资约50亿元，规划机柜约1.56万架",
+  "features": [
+   "AI智算/云",
+   "示范区集群核心"
+  ],
+  "source": "浙江省政府网"
+ },
+ {
+  "name": "中国移动粤港澳(韶关)数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "广东韶关",
+  "lon": 113.6,
+  "lat": 24.81,
+  "year": 2025,
+  "operator": "中国移动",
+  "operator_type": "国有运营商",
+  "scale": "总投资超56亿元，规划3.2万机架",
+  "features": [
+   "AI智算",
+   "超1万P智算承载"
+  ],
+  "source": "国资委/广东省政数局"
+ },
+ {
+  "name": "中国移动成渝(重庆)江南数据中心",
+  "country": "中国",
+  "country_code": "CN",
+  "city": "重庆",
+  "lon": 106.55,
+  "lat": 29.56,
+  "year": 2025,
+  "operator": "中国移动",
+  "operator_type": "国有运营商",
+  "scale": "规划1万个标准机架、10万台高性能服务器",
+  "features": [
+   "AI智算"
+  ],
+  "source": "人民网重庆2025-03/重庆市政府网"
+ }
+]
