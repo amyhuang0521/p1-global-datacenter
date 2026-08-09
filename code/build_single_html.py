@@ -56,14 +56,17 @@ def main():
         inline_js, index_html
     )
 
-    # 3. 在 <head> 末尾注入 GeoJSON + 地球纹理（dataURL）
+    # 3. 在 <head> 末尾注入 GeoJSON + 地球纹理（dataURL）+ 中心点
     geojson_text = read(os.path.join(DIST, "data", "world.geojson"), "r")
     earth_b64 = base64.b64encode(read(os.path.join(DIST, "data", "earth.jpg"), "rb")).decode("ascii")
+    # 中心点来自项目根 data/world_dc_points.json
+    centers_text = read(os.path.join(BASE, "data", "world_dc_points.json"), "r")
     inject = (
         "<script>\n"
         "// 单文件内联资源（由 build_single_html.py 注入）\n"
         f"window.__P1_GEOJSON__ = {geojson_text};\n"
         f"window.__P1_EARTH__ = 'data:image/jpeg;base64,{earth_b64}';\n"
+        f"window.__P1_CENTERS__ = {centers_text};\n"
         "</script>\n"
     )
     # 插入到 <head> 结束前

@@ -1,120 +1,146 @@
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import GlobeMap from './components/GlobeMap.vue'
+import CountryMap from './components/CountryMap.vue'
 import DetailPanel from './components/DetailPanel.vue'
-import { api } from './api'
+import { zhName } from './countryMap'
+import { COUNTRY_INFO } from './countryInfo'
 
-// 状态
-const mode = ref(null)          // 'country' | 'center' | null
-const countryStats = ref(null)  // 国家统计数据
-const centerDetail = ref(null)  // 数据中心详情
-const activeCountry = ref(null) // 驱动地球转动
-const focusPoint = ref(null)    // 聚焦某中心点
-const countries = ref([])       // 国家列表（顶栏下拉）
-const backendOk = ref(false)
+// 视图：'globe' 全球 3D 地球；'country' 该国地图
+const view = ref('globe')
+const currentCountry = ref(null)     // 当前选中国家 code
 
-// 顶栏国家跳转
+// 数据中心详情面板
+const centerDetail = ref(null)
+
+// 顶栏国家下拉
 const selectedCountry = ref('')
 
-async function loadCountries() {
-  try {
-    countries.value = await api.countries()
-    backendOk.value = true
-  } catch (e) {
-    backendOk.value = false
-    console.error('后端不可用:', e)
-  }
-}
+// 所有国家+数据点（从 window.__P1_CENTERS__ 内置读取，不依赖后端）
+const allCenters = ref([])
+const countryOptions = ref([])
 
-// 点击国家 → 加载统计并让地球转动
-async function onCountryClick(c) {
-  activeCountry.value = c.code
+onMounted(() => {
+  if (window.__P1_CENTERS__ && Array.isArray(window.__P1_CENTERS__)) {
+    allCenters.value = window.__P1_CENTERS__
+    // 聚合国家下拉选项
+    const map = new Map()
+    for (const c of allCenters.value) {
+      map.set(c.country_code, (map.get(c.country_code) || 0) + 1)
+    }
+    countryOptions.value = Array.from(map.entries())
+      .map(([code, count]) => ({ code, name_zh: COUNTRY_INFO[code]?.name_zh || zhName(code), count }))
+      .sort((a, b) => b.count - a.count)
+  }
+})
+
+// 当前国家的中心点（从全集过滤）
+const currentCenters = computed(() => {
+  if (!currentCountry.value) return []
+  return allCenters.value.filter(c => c.country_code === currentCountry.value)
+})
+
+// GlobeMap 事件：点击国家
+function onCountryClick(c) {
+  currentCountry.value = c.code
+  view.value = 'country'
   selectedCountry.value = c.code
-  try {
-    countryStats.value = await api.countryStats(c.code)
-    mode.value = 'country'
-    focusPoint.value = null
-  } catch (e) {
-    console.error(e)
-  }
-}
-
-// 点击数据点 → 加载详情
-async function onCenterClick(c) {
-  // c 可能是 GlobeMap 的简化点 {dcId} 或 DetailPanel 的 brief {id}
-  const id = c.dcId ?? c.id
-  if (id == null) return
-  try {
-    centerDetail.value = await api.center(id)
-    focusPoint.value = { lon: centerDetail.value.lon, lat: centerDetail.value.lat, id }
-    activeCountry.value = null
-    mode.value = 'center'
-  } catch (e) {
-    console.error(e)
-  }
-}
-
-function closePanel() {
-  mode.value = null
-  countryStats.value = null
   centerDetail.value = null
-  activeCountry.value = null
-  focusPoint.value = null
+}
+
+// GlobeMap 事件：点击数据点
+function onGlobePointClick(c) {
+  openCenter(c.dcId)
+}
+
+// CountryMap 事件：点击数据点
+function onCountryPointClick(dcId) {
+  openCenter(dcId)
+}
+
+// 打开数据中心详情
+function openCenter(id) {
+  if (id == null) return
+  const c = allCenters.value.find(x => x.id === id)
+  if (c) {
+    centerDetail.value = c
+  }
+}
+
+// 关闭详情面板
+function closeDetail() {
+  centerDetail.value = null
+}
+
+// 返回地球
+function backToGlobe() {
+  view.value = 'globe'
+  currentCountry.value = null
   selectedCountry.value = ''
+  centerDetail.value = null
 }
 
 // 顶栏下拉跳转
 function jumpCountry() {
-  const c = countries.value.find(x => x.code === selectedCountry.value)
-  if (c) onCountryClick(c)
+  if (!selectedCountry.value) return
+  currentCountry.value = selectedCountry.value
+  view.value = 'country'
+  centerDetail.value = null
 }
-
-onMounted(loadCountries)
 </script>
 
 <template>
   <div class="app">
     <!-- 顶栏 -->
     <header class="topbar">
-      <h1 class="logo">🌍 全球大数据中心分布</h1>
+      <h1 class="logo" @click="backToGlobe" style="cursor:pointer">🌍 全球大数据中心分布</h1>
       <div class="topbar-right">
-        <span v-if="!backendOk" class="backend-warn">⚠ 后端未连接</span>
         <select v-model="selectedCountry" class="country-select" @change="jumpCountry">
           <option value="" disabled>快速跳转国家…</option>
-          <option v-for="c in countries" :key="c.code" :value="c.code">
+          <option v-for="c in countryOptions" :key="c.code" :value="c.code">
             {{ c.name_zh }}（{{ c.count }}）
           </option>
         </select>
       </div>
     </header>
 
-    <!-- 3D 地球 -->
-    <main class="map-area">
+    <!-- 主内容 -->
+    <main class="main-area" :class="{ 'with-panel': centerDetail }">
+      <!-- 视图 1: 3D 地球 -->
       <GlobeMap
-        :active-country="activeCountry"
-        :focus-point="focusPoint"
+        v-if="view === 'globe'"
         @country-click="onCountryClick"
-        @center-click="onCenterClick"
+        @center-click="onGlobePointClick"
       />
 
-      <!-- 图例 -->
-      <div class="legend">
+      <!-- 视图 2: 该国地图 -->
+      <CountryMap
+        v-else
+        :code="currentCountry"
+        :centers="currentCenters"
+        @center-click="onCountryPointClick"
+        @back="backToGlobe"
+      />
+
+      <!-- 图例（仅地球视图） -->
+      <div v-if="view === 'globe'" class="legend">
         <div class="lg-title">数据中心年份</div>
         <div class="lg-bar" />
-        <div class="lg-labels"><span>2010</span><span>2015</span><span>2020</span><span>2025</span></div>
+        <div class="bar-labels">
+          <span>2010</span><span>2015</span><span>2020</span><span>2025</span>
+        </div>
         <div class="lg-row"><span class="dot" style="background:#123C7E"></span> AI智算（近年新建）</div>
         <div class="lg-row"><span class="dot" style="background:#6B9BD6"></span> 通用云 / 传统</div>
-        <div class="lg-note">国家色深 = 数据中心数量 · 拖动旋转 · 滚轮缩放</div>
+        <div class="lg-note">点击国家 → 跳转到该国数据中心地图</div>
       </div>
     </main>
 
-    <!-- 右侧详情面板 -->
+    <!-- 右侧详情面板（数据中心详情） -->
     <DetailPanel
-      :mode="mode"
-      :country="countryStats"
+      v-if="centerDetail"
+      mode="center"
       :center="centerDetail"
-      @close="closePanel"
-      @select-center="onCenterClick"
+      @close="closeDetail"
     />
   </div>
 </template>
@@ -135,7 +161,7 @@ onMounted(loadCountries)
   position: fixed;
   top: 0;
   left: 0;
-  right: 380px;
+  right: 0;
   height: 52px;
   display: flex;
   align-items: center;
@@ -148,7 +174,6 @@ onMounted(loadCountries)
 }
 .logo { font-size: 17px; font-weight: 700; letter-spacing: 1px; }
 .topbar-right { display: flex; align-items: center; gap: 12px; }
-.backend-warn { font-size: 12px; color: #ffb057; }
 .country-select {
   background: rgba(110, 168, 255, 0.08);
   border: 1px solid rgba(110, 168, 255, 0.2);
@@ -158,10 +183,20 @@ onMounted(loadCountries)
   border-radius: 8px;
   cursor: pointer;
   outline: none;
+  min-width: 180px;
 }
-.country-select option { background: #0a1226; }
+.country-select option { background: #0a1226; color: #dbe6ff; }
 
-.map-area { flex: 1; position: relative; }
+.main-area {
+  flex: 1;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding-top: 52px;          /* 让出顶栏 */
+  padding-right: 0;
+  transition: padding-right 0.3s ease;
+}
+.main-area.with-panel { padding-right: 380px; }
 
 .legend {
   position: absolute;
@@ -180,7 +215,7 @@ onMounted(loadCountries)
 }
 .lg-title { font-size: 12px; font-weight: 700; color: #a8c4ff; margin-bottom: 6px; }
 .lg-bar { height: 8px; border-radius: 4px; background: linear-gradient(90deg, #C5D9F1, #99BBE6, #6B9BD6, #3D7BC6, #123C7E); }
-.lg-labels { display: flex; justify-content: space-between; font-size: 10px; margin-top: 2px; }
+.bar-labels { display: flex; justify-content: space-between; font-size: 10px; margin-top: 2px; }
 .lg-row { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
 .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
 .lg-note { margin-top: 8px; font-size: 10.5px; color: #5a6d99; border-top: 1px solid rgba(90,130,255,.12); padding-top: 6px; }
