@@ -56,17 +56,35 @@ def main():
         inline_js, index_html
     )
 
-    # 3. 在 <head> 末尾注入 GeoJSON + 地球纹理（dataURL）+ 中心点
+    # 3. 在 <head> 末尾注入 GeoJSON + 地球纹理（dataURL）+ 中心点 + 行政区域
     geojson_text = read(os.path.join(DIST, "data", "world.geojson"), "r")
     earth_b64 = base64.b64encode(read(os.path.join(DIST, "data", "earth.jpg"), "rb")).decode("ascii")
-    # 中心点来自项目根 data/world_dc_points.json
-    centers_text = read(os.path.join(BASE, "data", "world_dc_points.json"), "r")
+    # 中心点：附加 id（索引）+ 区域归属 + jitter 坐标
+    centers = json.loads(read(os.path.join(BASE, "data", "world_dc_points.json"), "r"))
+    dc_regions = json.loads(read(os.path.join(BASE, "data", "dc_regions.json"), "r"))
+    for i, c in enumerate(centers):
+        info = dc_regions.get(str(i), {})
+        c["id"] = i
+        c["region"] = info.get("region")
+        c["jlon"] = info.get("jlon", c["lon"])
+        c["jlat"] = info.get("jlat", c["lat"])
+    centers_text = json.dumps(centers, ensure_ascii=False)
+
+    # 行政区域数据（24 国）
+    admin1 = {}
+    for fname in sorted(os.listdir(os.path.join(BASE, "data", "admin1"))):
+        if fname.endswith(".json"):
+            code = fname[:-5]
+            admin1[code] = json.loads(read(os.path.join(BASE, "data", "admin1", fname), "r"))
+    admin1_text = json.dumps(admin1, ensure_ascii=False)
+
     inject = (
         "<script>\n"
         "// 单文件内联资源（由 build_single_html.py 注入）\n"
         f"window.__P1_GEOJSON__ = {geojson_text};\n"
         f"window.__P1_EARTH__ = 'data:image/jpeg;base64,{earth_b64}';\n"
         f"window.__P1_CENTERS__ = {centers_text};\n"
+        f"window.__P1_ADMIN1__ = {admin1_text};\n"
         "</script>\n"
     )
     # 插入到 <head> 结束前
@@ -97,7 +115,7 @@ def main():
     size_mb = len(index_html.encode("utf-8")) / 1024 / 1024
     print(f"✅ 单文件已生成：{OUT}")
     print(f"   大小：{size_mb:.2f} MB")
-    print(f"   内联资源：JS / CSS / world.geojson (1MB) / earth.jpg (826KB)")
+    print(f"   内联资源：JS / CSS / world.geojson / earth.jpg / 24 国 admin1 / 220 中心点")
 
 
 if __name__ == "__main__":

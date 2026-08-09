@@ -120,15 +120,19 @@ const yearBars = computed(() => {
 
 <style scoped>
 .panel {
-  width: 380px;
-  height: 100%;
-  background: rgba(8, 14, 30, 0.92);
+  position: fixed;
+  right: 0;
+  top: 52px;
+  bottom: 0;
+  width: 400px;
+  background: rgba(8, 14, 30, 0.95);
   backdrop-filter: blur(8px);
   border-left: 1px solid rgba(90, 130, 255, 0.15);
+  box-shadow: -4px 0 24px rgba(0, 0, 0, 0.45);
   display: flex;
   flex-direction: column;
   color: #dbe6ff;
-  z-index: 10;
+  z-index: 30;
 }
 .panel-header {
   padding: 18px 20px 14px;

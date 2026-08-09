@@ -1,13 +1,13 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
-import GlobeMap from './components/GlobeMap.vue'
+import WorldMap from './components/WorldMap.vue'
 import CountryMap from './components/CountryMap.vue'
 import DetailPanel from './components/DetailPanel.vue'
 import { zhName } from './countryMap'
 import { COUNTRY_INFO } from './countryInfo'
 
-// 视图：'globe' 全球 3D 地球；'country' 该国地图
-const view = ref('globe')
+// 视图：'world' 世界平面地图；'country' 该国地图
+const view = ref('world')
 const currentCountry = ref(null)     // 当前选中国家 code
 
 // 数据中心详情面板
@@ -40,17 +40,12 @@ const currentCenters = computed(() => {
   return allCenters.value.filter(c => c.country_code === currentCountry.value)
 })
 
-// GlobeMap 事件：点击国家
+// WorldMap 事件：点击国家
 function onCountryClick(c) {
   currentCountry.value = c.code
   view.value = 'country'
   selectedCountry.value = c.code
   centerDetail.value = null
-}
-
-// GlobeMap 事件：点击数据点
-function onGlobePointClick(c) {
-  openCenter(c.dcId)
 }
 
 // CountryMap 事件：点击数据点
@@ -72,9 +67,9 @@ function closeDetail() {
   centerDetail.value = null
 }
 
-// 返回地球
+// 返回世界地图
 function backToGlobe() {
-  view.value = 'globe'
+  view.value = 'world'
   currentCountry.value = null
   selectedCountry.value = ''
   centerDetail.value = null
@@ -106,11 +101,10 @@ function jumpCountry() {
 
     <!-- 主内容 -->
     <main class="main-area" :class="{ 'with-panel': centerDetail }">
-      <!-- 视图 1: 3D 地球 -->
-      <GlobeMap
-        v-if="view === 'globe'"
+      <!-- 视图 1: 世界平面地图 -->
+      <WorldMap
+        v-if="view === 'world'"
         @country-click="onCountryClick"
-        @center-click="onGlobePointClick"
       />
 
       <!-- 视图 2: 该国地图 -->
@@ -122,8 +116,8 @@ function jumpCountry() {
         @back="backToGlobe"
       />
 
-      <!-- 图例（仅地球视图） -->
-      <div v-if="view === 'globe'" class="legend">
+      <!-- 图例（仅世界视图） -->
+      <div v-if="view === 'world'" class="legend">
         <div class="lg-title">数据中心年份</div>
         <div class="lg-bar" />
         <div class="bar-labels">
@@ -135,13 +129,15 @@ function jumpCountry() {
       </div>
     </main>
 
-    <!-- 右侧详情面板（数据中心详情） -->
-    <DetailPanel
-      v-if="centerDetail"
-      mode="center"
-      :center="centerDetail"
-      @close="closeDetail"
-    />
+    <!-- 右侧详情弹窗（滑出式） -->
+    <Transition name="slide-right">
+      <DetailPanel
+        v-if="centerDetail"
+        mode="center"
+        :center="centerDetail"
+        @close="closeDetail"
+      />
+    </Transition>
   </div>
 </template>
 
@@ -187,16 +183,19 @@ function jumpCountry() {
 }
 .country-select option { background: #0a1226; color: #dbe6ff; }
 
+/* 右侧详情弹窗滑入动画 */
+.slide-right-enter-active,
+.slide-right-leave-active { transition: transform 0.3s ease; }
+.slide-right-enter-from,
+.slide-right-leave-to { transform: translateX(100%); }
+
 .main-area {
   flex: 1;
   position: relative;
   width: 100%;
   height: 100%;
   padding-top: 52px;          /* 让出顶栏 */
-  padding-right: 0;
-  transition: padding-right 0.3s ease;
 }
-.main-area.with-panel { padding-right: 380px; }
 
 .legend {
   position: absolute;
